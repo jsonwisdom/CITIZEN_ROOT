@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T16:46:30Z",
+  "updated_at": "2026-12-31T17:50:13Z",
   "topics": [
     {
       "id": "civic",
@@ -330,6 +330,40 @@
         {
           "label": "Senate proceedings",
           "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "December 28 digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1750Z",
+      "published_at": "2026-12-31T17:50:13Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Senate schedule passes; completion still unconfirmed",
+      "summary": "At 11:50 a.m. Central, the Senate's scheduled 11 a.m. meeting is 50 minutes past its announced start. The official floor page still describes the meeting prospectively; actual completion is unverified.",
+      "evidence": "Senate Daily Press and floor proceedings pages retain the noon Eastern schedule. House video access page checked; House meeting scheduled for 2 p.m. Central per December 28 digest. GovInfo collection returned no readable text; December 28 digest recovered separately. White House index retains seven reported signings dated December 31. Record types: schedules, prior digest, statement index and video access links; recordings not reviewed. Exact event and posting times unknown.",
+      "counterpoint": "A prospective page may remain unchanged after a short session; this observation does not establish a missed session, publication delay or legal violation. Citizen acknowledgment unknown.",
+      "improvement": "Compare the next available completed Senate record with the scheduled start; record first observed availability separately from official publication time. Do not calculate actual latency from the 50-minute schedule interval.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
         },
         {
           "label": "December 28 digest",

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T21:50:00Z",
+  "updated_at": "2026-12-31T22:43:27Z",
   "topics": [
     {
       "id": "civic",
@@ -501,6 +501,36 @@
           "label": "House Clerk fallback floor summary",
           "url": "https://clerk.house.gov/static/"
         },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T2243Z",
+      "published_at": "2026-12-31T22:43:27Z",
+      "topic": "civic-comms",
+      "lane": "STATUS",
+      "title": "Public record reconciliation: veto document remains unconfirmed",
+      "summary": "The four official channels were checked again. The standalone House Document 119-218 could not be recovered in this check; no new completed proceedings were established.",
+      "evidence": "House video access page links to live proceedings; no recording reviewed. Senate floor page still lists the December 31 noon Eastern schedule prospectively. GovInfo collection returned no readable text and the attempted standalone document lookup was inaccessible. White House statements index retains seven reported signings dated December 31. Actual Senate event time and exact posting times remain unknown. Prior House floor timestamps remain historical findings, not newly verified here.",
+      "counterpoint": "An inaccessible document or unchanged schedule may reflect indexing, interface or publication timing; it does not establish withholding or a legal violation. Citizen acknowledgment is unknown.",
+      "improvement": "Supreme Seymour asks whether the veto message can be joined across executive and legislative records. Librarian and Merkle Root preserve four source links; Quorum Quinn separates access failure from misconduct; Gopher Math leaves latency unknown; Computer Wizard proposes matching one document identifier against the next readable Congressional Record. These are analytical roles, not separate model executions.",
+      "status": "PARTIAL",
+      "sources": [
         {
           "label": "House video access",
           "url": "https://www.house.gov/watch-houselive"

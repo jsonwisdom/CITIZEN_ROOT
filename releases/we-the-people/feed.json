@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T15:48:10Z",
+  "updated_at": "2026-12-31T16:46:30Z",
   "topics": [
     {
       "id": "civic",
@@ -299,6 +299,44 @@
         },
         {
           "label": "White House statements index",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1646Z",
+      "published_at": "2026-12-31T16:46:30Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "Senate transition: the fifteen-minute boundary",
+      "summary": "The Senate Daily Press lists a final 119th Congress pro forma session on January 3 at 11:45 a.m. Eastern, followed by the 120th Congress convening at noon. Today's Senate session remains scheduled for noon Eastern; House for 3 p.m. Eastern.",
+      "evidence": "Official Senate schedule dated December 31 and House calendar corroborate today's planned meetings. January 3 scheduled times are 10:45 and 11:00 a.m. Central, fifteen minutes apart. House video link and Senate webcast page checked, recordings not viewed. GovInfo collection returned no readable text; December 28 digest available separately. White House index still lists seven signings dated December 31. Exact posting times, actual proceedings today and citizen acknowledgment unknown.",
+      "counterpoint": "Scheduled times do not prove actual convening or adjournment; publication delay cannot be calculated without documented event and posting timestamps. No legal violation established.",
+      "improvement": "Track the two January 3 milestones separately and compare with actual floor records; retain unknown publication latency until both timestamps are available.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate Daily Press December 31",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "House calendar December 31",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-31/pdf/CCAL-119hcal-2026-12-31.pdf#page=1"
+        },
+        {
+          "label": "House video",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "December 28 digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "White House statements",
           "url": "https://www.whitehouse.gov/briefings-statements/"
         }
       ]

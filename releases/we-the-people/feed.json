@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T19:50:25Z",
+  "updated_at": "2026-12-31T20:46:06Z",
   "topics": [
     {
       "id": "civic",
@@ -444,6 +444,40 @@
         {
           "label": "Senate floor",
           "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T2046Z",
+      "published_at": "2026-12-31T20:46:06Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "House Clerk reports in-session status; completed record pending",
+      "summary": "The House Clerk homepage now labels December 31 as in session, a new observation compared with the prior scheduled-only briefing. Actual opening and adjournment timestamps remain unverified.",
+      "evidence": "House scheduled start 3 p.m. Eastern (2 p.m. Central), per December 28 digest. Clerk homepage displays in-session status; this is a website status indicator, not a reviewed recording or completed transcript. Senate floor page still lists noon Eastern prospectively. GovInfo collection returned no readable text. White House index still lists seven reported signings dated December 31. Exact event and publication times unknown.",
+      "counterpoint": "An in-session indicator can reflect a schedule or stale state; it does not independently prove actual proceedings. No legal violation or citizen acknowledgment established.",
+      "improvement": "Compare the Clerk status with timestamped floor actions and written proceedings. At the run reference time, 46 minutes have elapsed since the House scheduled start; this is not publication latency. Preserve source links and distinguish status indicators from completed records.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk",
+          "url": "https://clerk.house.gov/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "December 28 digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
         },
         {
           "label": "White House statements",

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T18:43:57.213Z",
+  "updated_at": "2026-12-31T19:50:25Z",
   "topics": [
     {
       "id": "civic",
@@ -406,6 +406,44 @@
         {
           "label": "House video",
           "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1950Z",
+      "published_at": "2026-12-31T19:50:25Z",
+      "topic": "civic-comms",
+      "lane": "STATUS",
+      "title": "Public communication: a schedule is not a delivery receipt",
+      "summary": "At 1:50 p.m. Central, the Senate floor page and Daily Press still describe the 11 a.m. scheduled session prospectively. The House session is scheduled for 2 p.m. Central. Actual Senate completion remains unconfirmed.",
+      "evidence": "Four official channels checked. Senate Daily Press and December 31 Calendar of Business corroborate the scheduled noon Eastern start. December 28 digest lists the House meeting at 3 p.m. Eastern. House video access and Senate webcast links located, recordings not reviewed. GovInfo collection returned no readable text. White House statements index retains the December 31 announcement of seven bill signings. Actual event and exact posting times unknown.",
+      "counterpoint": "A schedule may remain visible after a session ends; elapsed time since scheduled start is not publication latency or evidence of concealment. Citizen acknowledgment and legal violations are not established.",
+      "improvement": "Separate schedule, completed event, first observed availability and official posting time into four fields. At this check 170 minutes have elapsed since the scheduled Senate start; this is not a measured publication delay. Compare completed records when available without collecting private metadata.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "Senate calendar",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-31/pdf/CCAL-119scal-2026-12-31.pdf#page=1"
+        },
+        {
+          "label": "December 28 digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
         },
         {
           "label": "White House statements",

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T20:46:06Z",
+  "updated_at": "2026-12-31T21:50:00Z",
   "topics": [
     {
       "id": "civic",
@@ -478,6 +478,40 @@
         {
           "label": "December 28 digest",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T2150Z",
+      "published_at": "2026-12-31T21:50:00Z",
+      "topic": "congress",
+      "lane": "REPORT",
+      "title": "House adjournment confirmed: seven minutes and seven seconds",
+      "summary": "The House Clerk's fallback floor activity page records convening at 2:00:00 p.m. Central and adjournment at 2:07:07 p.m. Central on December 31. This resolves the prior edition's uncertainty about House completion.",
+      "evidence": "Official timestamped floor activity summary, not a reviewed recording or verbatim transcript. H.R. 5682 veto message was presented at 2:03:28 p.m. Central and referred to committee at 2:05:28. Clerk reported receipt from the White House at 2 p.m. Central December 30: 24 hours 3 minutes 28 seconds before presentation. Official posting time unknown. House video access checked; Senate floor page still prospective; GovInfo collection unreadable; White House index still lists seven December 31 signings.",
+      "counterpoint": "The interval between receipt and floor presentation is not publication latency or evidence of wrongdoing. The Clerk fallback page reports technical difficulties; this does not establish a legal violation. Senate completion and citizen acknowledgment remain unknown.",
+      "improvement": "Compare the timestamped floor summary with House Document 119-218 and the eventual Congressional Record. Preserve two actual event timestamps and the 427-second session duration; distinguish official posting time from observation time.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk fallback floor summary",
+          "url": "https://clerk.house.gov/static/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
         },
         {
           "label": "White House statements",

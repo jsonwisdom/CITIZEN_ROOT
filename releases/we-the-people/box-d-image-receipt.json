@@ -1,7 +1,7 @@
 {
   "schema": "BOX_D_WE_THE_PEOPLE_IMAGE_RECEIPT_V1",
   "receiptId": "WTP-BOX-D-20261231-001",
-  "generatedAt": "2026-12-31T13:51:39.688Z",
+  "generatedAt": "2026-12-31T14:02:55.863Z",
   "mode": "LOCAL_DETERMINISTIC_ROLE_GATED_EXECUTION",
   "policy": {
     "repository": "https://github.com/jsonwisdom/seymour-swarm-orchestrator",

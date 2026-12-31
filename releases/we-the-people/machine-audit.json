@@ -1,0 +1,115 @@
+{
+  "schema": "WTP_MACHINE_WATCH_V1",
+  "id": "MACHINE-WATCH-20261231-001",
+  "issued_at": "2026-12-31T14:02:31.032Z",
+  "mode": "LOCAL_SEYMOUR_ROLE_GATED_ORCHESTRATION",
+  "policy": {
+    "source": "https://github.com/jsonwisdom/seymour-swarm-orchestrator/blob/main/src/constitutional-rules.ts",
+    "verified_git_blob": "1ccb314edfe86cfcbf067e717e4ccd3e3acfc2b4"
+  },
+  "facts": {
+    "scheduled_at": "2026-12-31T13:46:00Z",
+    "completed_at": "2026-12-31T13:50:48.847861Z",
+    "recorded_run_status": "completed",
+    "scheduled_run_published": false,
+    "manual_recovery_at": "2026-12-31T13:55:03.669Z",
+    "manual_recovery_edition": "WTP-20261231T1355Z",
+    "feed_blob_sha": "9d9b2a2e324c55c1e5a3d744b6239dc5336e53c6",
+    "feed_edition_count": 2,
+    "website_deployed_at": "2026-12-31T13:52:07.861994Z",
+    "website_traffic_percent": 100,
+    "website_enabled": true,
+    "seymour_endpoint_enabled": true,
+    "box_d_local_gate": "PASS",
+    "box_d_hosted_gate": "HOLD_NO_IMAGE_AUDIT_ENDPOINT",
+    "automation_prompt_revised": true,
+    "automatic_publication_after_revision": "UNVERIFIED",
+    "source_commit": "7f9198114501f9f02d093c489031c48e0563074e",
+    "root_cause": "UNKNOWN — run result acknowledged no commit; no write-tool error recorded."
+  },
+  "checks": [
+    {
+      "role": "source",
+      "name": "Recover public delivery evidence",
+      "outcome": "PASS",
+      "result": {
+        "recordedRun": "COMPLETED",
+        "publication": "HOLD",
+        "manualRecovery": "WTP-20261231T1355Z",
+        "publicFeedEditions": 2
+      }
+    },
+    {
+      "role": "audit",
+      "name": "Distinguish scheduler, publication and deployment",
+      "outcome": "PASS",
+      "result": {
+        "websiteDeployment": "PASS",
+        "autonomousPublication": "NOT_VERIFIED",
+        "hostedSwarmImageAudit": "HOLD_NO_IMAGE_AUDIT_ENDPOINT",
+        "rootCause": "UNKNOWN — run result acknowledged no commit; no write-tool error recorded."
+      }
+    },
+    {
+      "role": "math",
+      "name": "Compute elapsed time and logical channels",
+      "outcome": "PASS",
+      "result": {
+        "scheduledToManualRecoverySeconds": 544,
+        "completedToManualRecoverySeconds": 255,
+        "quadLanes": 4,
+        "channelsPerLane": 64,
+        "logicalChannels": 256,
+        "independentAgentsClaimed": 0
+      }
+    },
+    {
+      "role": "legal",
+      "name": "Privacy and authority boundary",
+      "outcome": "PASS",
+      "result": {
+        "rawAudioAppStorage": false,
+        "arbitraryTranscriptEgress": false,
+        "disclosure": "Browser recognition may use browser speech provider. Fixed public presets only are sent to the Quad engine.",
+        "authority": false,
+        "publicWritePermission": false
+      }
+    },
+    {
+      "role": "replay",
+      "name": "Command replay and false receipt rejection",
+      "outcome": "PASS",
+      "result": {
+        "commandVectors": 24,
+        "syntheticReceiptBaseline": "PASS",
+        "adversarialReceiptRejections": 3,
+        "syntheticOnly": true,
+        "liveQuadReceipt": "PENDING_BROWSER_TEST",
+        "microphone": "PENDING_DEVICE_PERMISSION"
+      }
+    },
+    {
+      "role": "receipt",
+      "name": "Publication correction recorded",
+      "outcome": "PASS",
+      "result": {
+        "deliveryGateRevised": true,
+        "nextScheduledRun": "UNCHANGED",
+        "publicationRequires": "COMMIT_THEN_READBACK",
+        "authority": false
+      }
+    }
+  ],
+  "pass": 6,
+  "total": 6,
+  "localChecks": "PASS",
+  "hostedIndependentAgents": false,
+  "automaticPublication": "UNVERIFIED",
+  "microphoneOnDevice": "UNVERIFIED",
+  "authority": false,
+  "findings": {
+    "observedPublicationFailure": 1,
+    "manualRecovery": 1,
+    "automaticRecoveryVerified": 0
+  }
+}

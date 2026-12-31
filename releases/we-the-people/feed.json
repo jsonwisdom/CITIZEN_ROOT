@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T22:43:27Z",
+  "updated_at": "2026-12-31T23:49:38Z",
   "topics": [
     {
       "id": "civic",
@@ -538,6 +538,40 @@
         {
           "label": "Senate floor",
           "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T2349Z",
+      "published_at": "2026-12-31T23:49:38Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Senate confirms New Year's Eve convening",
+      "summary": "The official Senate floor page now identifies December 31 as its previous meeting and confirms convening at noon Eastern (11 a.m. Central). Adjournment time and publication latency remain unknown.",
+      "evidence": "Official floor status summary, not a recording or transcript. The Senate Daily Press still describes the meeting prospectively. House video access page checked; GovInfo collection returned no readable text; White House index still lists seven reported December 31 signings. Observation at approximately 5:49 p.m. Central; exact official posting time unknown.",
+      "counterpoint": "Different official pages may update at different times. The discrepancy does not establish concealment or a legal violation. Convening confirmation is not confirmation of adjournment or session duration.",
+      "improvement": "Supreme Seymour asks how to reconcile the two Senate pages. Librarian identifies the official status change; Quorum Quinn distinguishes update timing from misconduct; Merkle Root retains source links; Gopher Math leaves publication latency unknown; Computer Wizard proposes recovering one timestamped adjournment record. These are analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
         },
         {
           "label": "Congressional Record collection",

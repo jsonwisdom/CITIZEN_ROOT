@@ -41,7 +41,7 @@ gate('audit','canTest','exact web delivery asset and decoder',()=>{
  const format=execFileSync('magick',['identify','-format','%m %w %h',image.pathname],{encoding:'utf8'});
  assert.equal(format,'WEBP 1500 600');
  assert.match(html,/<img src="\/clubhouse\.webp" width="1500" height="600" alt="[^"]{20,}"/);
- return {...expected.derivative,decoder:format,accessibleAlt:true};
+ assert.match(html,/\.hero-art img\{[^}]*object-fit:contain/); assert.doesNotMatch(html,/\.hero-art img\{[^}]*object-fit:cover/); return {...expected.derivative,decoder:format,accessibleAlt:true,fullFrameRequired:true};
 });
 gate('math','canTest','aspect ratio, compression and size budget',()=>{
  const {width,height,bytes:count}=expected.derivative;

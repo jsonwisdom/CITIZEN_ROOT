@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T13:55:03.669Z",
+  "updated_at": "2026-12-31T14:16:03.088Z",
   "topics": [
     {
       "id": "civic",
@@ -81,6 +81,21 @@
       "id": "garbage",
       "name": "Garbage Press",
       "description": "Clearly labeled satire and civic humor"
+    },
+    {
+      "id": "machine-watch",
+      "name": "Machine Watch",
+      "description": "Audit our own reporting, receipts, missing results and corrective action."
+    },
+    {
+      "id": "civic-comms",
+      "name": "Civic / Cosmic Comms",
+      "description": "Past, present, and fictional future communications, standards and privacy."
+    },
+    {
+      "id": "dc-records",
+      "name": "DC Public Record Desk",
+      "description": "Public official proceedings, video, records, common reporting windows, and gaps."
     }
   ],
   "characters": [
@@ -123,6 +138,26 @@
       "name": "Penny Intelligence",
       "purpose": "Package accountable, evidence-linked results",
       "kind": "Recovered product"
+    },
+    {
+      "name": "Hex 64",
+      "purpose": "The public voice and command layer; routes bounded requests to Quad's four logical lanes.",
+      "kind": "Recovered architecture · implemented interface"
+    },
+    {
+      "name": "Sister Syntax",
+      "purpose": "Fictional voice interface and browser speech controls.",
+      "kind": "Recovered fictional role"
+    },
+    {
+      "name": "Comms Inspector",
+      "purpose": "Tests the system, separates content from metadata, and preserves gaps.",
+      "kind": "New fictional training role"
+    },
+    {
+      "name": "Legal Reviewer",
+      "purpose": "Independently examines documented purpose, authority and scope.",
+      "kind": "New fictional training role"
     }
   ],
   "updates": [
@@ -171,6 +206,66 @@
         {
           "label": "U.S. Senate Daily Press — published schedule",
           "url": "https://www.dailypress.senate.gov/?gsid=e1d6991a-d8f8-409f-a676-ce7b32089124"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1416Z-SELF",
+      "published_at": "2026-12-31T14:16:03.088Z",
+      "topic": "machine-watch",
+      "lane": "STATUS",
+      "title": "Machine Watch: audit the machine before trusting the broadcast",
+      "summary": "The first scheduled hourly run finished research without publishing. Manual recovery published the constitutional-clock briefing. The delivery gate now requires a commit attempt and readback before claiming publication.",
+      "evidence": "The public audit records the scheduler/commit discrepancy, a 544-second scheduled-to-manual-recovery interval, six local Seymour role-gated checks and four live Quad preset responses with browser-side hash replay. The latest static release includes Hex 64 controls.",
+      "counterpoint": "Root cause of the missed write remains unknown. A passed hash replay does not establish factual truth or independent model execution. Actual microphone capture and autonomous publication after the correction remain unverified.",
+      "improvement": "Measure successful verified publications divided by scheduled runs; distinguish attempts, commits and readbacks. Keep missing results visible instead of counting a completed research run as a publication.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Machine Watch audit",
+          "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/machine-audit.json"
+        },
+        {
+          "label": "Quad live response receipt",
+          "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/hex64-live-receipt.json"
+        },
+        {
+          "label": "Public GitHub recovery commit",
+          "url": "https://github.com/jsonwisdom/CITIZEN_ROOT/commit/7f9198114501f9f02d093c489031c48e0563074e"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1416Z",
+      "published_at": "2026-12-31T14:16:03.088Z",
+      "topic": "dc-records",
+      "lane": "ANALYSIS",
+      "title": "The Government Dial: can the public record close the communication gap?",
+      "summary": "Public question for both chambers: can we consistently join the time of a public proceeding, its official record or public video, publication time, available corrections and missing evidence? The Government Dial applies the same reporting lenses to House and Senate, without treating reporting frequency as legislative authority.",
+      "evidence": "The House Clerk offers a public floor video source, the Senate provides proceedings and webcast information, and GovInfo describes the Congressional Record as a daily publication on days Congress is in session. A public record and a video are distinct evidence types.",
+      "counterpoint": "Hourly reporting does not establish that Congress acted hourly, that every action is recorded, or that a public question was acknowledged. No private citizen metadata or private movements should be collected. An institutional response is unknown until supported by a legitimate record.",
+      "improvement": "Start with a bounded official-source check each hour, separately recording event time, publication time, function, source type and verification. Identify missing records, compare documented response times where available, and publish the same evidence for every reader. Use the Civic/Cosmic Comms inspection game to distinguish technical integrity, lawful authority, content and metadata.",
+      "status": "FOUNDATION",
+      "sources": [
+        {
+          "label": "House Clerk — official floor video",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "GovInfo — Congressional Record description",
+          "url": "https://www.govinfo.gov/help/crec"
+        },
+        {
+          "label": "Government Dial public interface",
+          "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/#government-dial"
+        },
+        {
+          "label": "Comms and Dial training receipt",
+          "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/comms-dial-audit.json"
         }
       ]
     }

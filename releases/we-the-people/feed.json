@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T17:50:13Z",
+  "updated_at": "2026-12-31T18:43:57.213Z",
   "topics": [
     {
       "id": "civic",
@@ -368,6 +368,44 @@
         {
           "label": "December 28 digest",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1843Z",
+      "published_at": "2026-12-31T18:43:57.213Z",
+      "topic": "agency",
+      "lane": "STATUS",
+      "title": "Public records: distinguish schedule from completed proceedings",
+      "summary": "The December 31 Senate floor and Daily Press pages still describe the noon Eastern meeting prospectively. The House meeting is scheduled for 3 p.m. Eastern. No completed December 31 proceedings were established in this bounded check.",
+      "evidence": "The December 28 Congressional Record, page S6863, records actual Senate convening and adjournment at 1:00:04 and 1:00:45 p.m. Eastern, a 41-second session. This is a written record, not a reviewed video. The House video access page and Senate webcast link were checked; recordings were not viewed. GovInfo collection yielded no readable text; the prior issue was recovered separately. White House index still lists seven reported signings dated December 31. Exact posting times and today's actual event times unknown.",
+      "counterpoint": "A short pro forma meeting and a stale schedule can coexist. Neither proves concealment or a legal violation. Citizen acknowledgment remains unknown.",
+      "improvement": "Use the December 28 written record as a baseline for event-time precision; compare today's actual start and end when available, and separately capture first observed availability and official posting time. Do not infer publication latency.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "December 28 Senate written proceedings",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=5"
+        },
+        {
+          "label": "December 28 digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "House video",
+          "url": "https://www.house.gov/watch-houselive"
         },
         {
           "label": "White House statements",

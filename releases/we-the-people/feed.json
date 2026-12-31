@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T14:16:03.088Z",
+  "updated_at": "2026-12-31T15:48:10Z",
   "topics": [
     {
       "id": "civic",
@@ -266,6 +266,40 @@
         {
           "label": "Comms and Dial training receipt",
           "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/comms-dial-audit.json"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1548Z",
+      "published_at": "2026-12-31T15:48:10Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "New Year's Eve: two chambers, one public clock",
+      "summary": "At 9:48 a.m. Central, official schedules list Senate and House pro forma meetings for 11 a.m. and 2 p.m. Central respectively on December 31. Neither scheduled meeting is treated as completed.",
+      "evidence": "The December 28 Congressional Record daily digest lists both meetings. The Senate floor page confirms its noon Eastern schedule; the House Clerk lists 3 p.m. Eastern. Record type: official schedule and prior written proceedings. Publication date of digest: December 28 issue; exact online posting time unknown. House video and Senate webcast links located, recordings not reviewed. White House statements index also checked; it lists a December 31 announcement of seven bills signed. Signing times and posting hour unknown.",
+      "counterpoint": "A pro forma session may involve little or no substantive business. A scheduled meeting is not evidence of completed proceedings; a missing same-day transcript before the meeting is not evidence of suppression. Citizen acknowledgment and legal authority findings remain unknown.",
+      "improvement": "Compare two scheduled meetings with actual floor timestamps and subsequent written records. Record first observed availability separately from official publication time; calculate latency only when both timestamps are documented. No private metadata required.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "December 28 Congressional Record daily digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "House Clerk floor activity",
+          "url": "https://clerk.house.gov/?CongressNum=116"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "White House statements index",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
         }
       ]
     }

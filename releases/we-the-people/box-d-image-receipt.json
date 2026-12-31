@@ -1,0 +1,125 @@
+{
+  "schema": "BOX_D_WE_THE_PEOPLE_IMAGE_RECEIPT_V1",
+  "receiptId": "WTP-BOX-D-20261231-001",
+  "generatedAt": "2026-12-31T13:48:57.234Z",
+  "mode": "LOCAL_DETERMINISTIC_ROLE_GATED_EXECUTION",
+  "policy": {
+    "repository": "https://github.com/jsonwisdom/seymour-swarm-orchestrator",
+    "source": "src/constitutional-rules.ts",
+    "gitBlob": "1ccb314edfe86cfcbf067e717e4ccd3e3acfc2b4",
+    "verifiedGitBlob": "1ccb314edfe86cfcbf067e717e4ccd3e3acfc2b4"
+  },
+  "source": {
+    "sha256": "01b5fc68457d0de9fd9089ca86ac088173ebdd04ee65e705bf496b5eaa019bb0",
+    "bytes": 3789262,
+    "width": 1983,
+    "height": 793,
+    "mime": "image/png"
+  },
+  "derivative": {
+    "sha256": "811fc265f054af9dfd32f40538927b324a3fea49fffbc6d35e0746e2cb6ce9c0",
+    "bytes": 303528,
+    "width": 1500,
+    "height": 600,
+    "mime": "image/webp"
+  },
+  "classification": "AI-generated fictional editorial art. Not a historical artifact, official record, factual finding or actual person likeness. No ownership determination.",
+  "sourceTransform": "ImageMagick strip metadata, resize to 1500 pixels width, WebP quality 80.",
+  "sourceArchive": "Original exact PNG captured in generation session; derivative and receipt preserved in GitHub.",
+  "humanReview": "User accepted mature visual; assistant inspected derivative. Initial child-focused renders superseded and not eligible for release.",
+  "result": {
+    "passed": 6,
+    "total": 6,
+    "localGate": "PASS",
+    "liveSwarmExecution": "HOLD_NO_IMAGE_AUDIT_ENDPOINT",
+    "independentAgentExecution": false
+  },
+  "checks": [
+    {
+      "role": "source",
+      "name": "source intake and exact original",
+      "outcome": "PASS",
+      "result": {
+        "classification": "AI_GENERATED_FICTIONAL_EDITORIAL_ART",
+        "sha256": "01b5fc68457d0de9fd9089ca86ac088173ebdd04ee65e705bf496b5eaa019bb0",
+        "bytes": 3789262,
+        "width": 1983,
+        "height": 793,
+        "mime": "image/png"
+      }
+    },
+    {
+      "role": "audit",
+      "name": "exact web delivery asset and decoder",
+      "outcome": "PASS",
+      "result": {
+        "sha256": "811fc265f054af9dfd32f40538927b324a3fea49fffbc6d35e0746e2cb6ce9c0",
+        "bytes": 303528,
+        "width": 1500,
+        "height": 600,
+        "mime": "image/webp",
+        "decoder": "WEBP 1500 600",
+        "accessibleAlt": true
+      }
+    },
+    {
+      "role": "math",
+      "name": "aspect ratio, compression and size budget",
+      "outcome": "PASS",
+      "result": {
+        "aspectRatio": "5:2",
+        "pixels": 900000,
+        "bytes": 303528,
+        "limitBytes": 350000,
+        "reductionPct": 91.99
+      }
+    },
+    {
+      "role": "legal",
+      "name": "editorial evidence boundary",
+      "outcome": "PASS",
+      "result": {
+        "classification": "fictional editorial artwork",
+        "authority": false,
+        "findings": 0,
+        "identityClaim": false,
+        "ownershipClaim": false,
+        "legalClearance": "NOT_DETERMINED",
+        "visualReview": "Assistant inspection: label legible, invented caricatures, not a documentary artifact; user visual acceptance recorded in conversation."
+      }
+    },
+    {
+      "role": "replay",
+      "name": "adversarial byte and disclosure replay",
+      "outcome": "PASS",
+      "result": {
+        "correctReplay": "PASS",
+        "mutatedByte": "REJECTED",
+        "truncatedImage": "REJECTED",
+        "disclosureRemoval": "DETECTED"
+      }
+    },
+    {
+      "role": "receipt",
+      "name": "publication scope and policy separation",
+      "outcome": "PASS",
+      "result": {
+        "humanVisualAcceptance": true,
+        "publicationAuthorityCreated": false,
+        "spending": false,
+        "productionOrchestration": "NOT_EXECUTED"
+      }
+    }
+  ],
+  "swarmPlan": {
+    "logicalTasks": 6,
+    "tasksPerBatch": 270,
+    "requiredBatches": 1,
+    "estimatedQueueOpsIfEnqueued": 18,
+    "queueOpsActuallySubmitted": 0,
+    "paidInferenceCalls": 0,
+    "description": "Six recovered Seymour roles; local checks actually executed. Existing hosted simulator is a separate system, and it cannot establish image verification."
+  },
+  "authority": false,
+  "findings": 0
+}

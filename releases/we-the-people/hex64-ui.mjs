@@ -1,4 +1,6 @@
 import {route,checkReceipt,PRESETS} from "./hex64-core.mjs";
+import {showEra,showCell,answerComms} from "./comms-ui.mjs";
+import {setDial} from "./dial-ui.mjs";
 const $=id=>document.getElementById(id);
 const status=$("hex-status"),result=$("hex-result"), receipt=$("hex-receipt"), input=$("hex-command"), talk=$("hex-talk"), read=$("hex-read"), stop=$("hex-stop");
 const synth=window.speechSynthesis, Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -54,7 +56,11 @@ async function run(raw,voice=false){
  case "search":$("search").value=cmd.value;$("search").dispatchEvent(new Event("input",{bubbles:true}));go("subjects");respond("Searching the public editions for "+cmd.value+".",false,false);if(voice)speak("Search loaded.");break;
  case "draft":$("ask-input").value=cmd.value;$("make-case").click();go("ask");respond("Your private, on-page investigation checklist is ready. It was not submitted or published.",voice);break;
  case "engine":await askEngine(cmd.preset,voice);break;
- case "help":respond("Try: latest update, read latest, play, answer one, next clue, machine audit, search Congress, question Why do laws change, or ask machine channels.",voice);break;
+ case "dial-decades":case "dial-annual":case "dial-quarterly":case "dial-monthly":case "dial-weekly":case "dial-daily":case "dial-hourly":go("government-dial");respond(setDial(cmd.action.slice(5)),voice);break;
+ case "comms-past":case "comms-now":case "comms-future":go("comms");respond(showEra(cmd.action.slice(6)),voice);break;
+ case "comms-inspector-content":case "comms-inspector-metadata":case "comms-legal-content":case "comms-legal-metadata":go("comms");respond(showCell(cmd.action.slice(6)),voice);break;
+ case "comms-answer":respond(answerComms(cmd.index),voice);break;
+ case "help":respond("Try: latest update, read latest, play, answer one, next clue, machine audit, search Congress, question Why do laws change, comms past, inspector metadata, comms answer one, or ask machine channels.",voice);break;
  default:respond("Command not recognized. Say help, or begin with “question” to create a private checklist.",voice);
  }
 }

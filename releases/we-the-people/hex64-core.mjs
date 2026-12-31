@@ -10,6 +10,8 @@ export function route(raw){
  const t=original.toLowerCase().replace(/^[\s]*(?:hey\s+)?hex\s*(?:sixty[ -]?four|64)\s*[,.:!?-]?\s*/,"").trim();
  const normalized=t.replace(/[.!?]+$/,"").replace(/\s+/g," ");
  const exact={
+ "government dial":"dial-hourly","dc desk":"dial-hourly","live proceedings":"dial-hourly","daily press":"dial-daily","government decades":"dial-decades","government annual":"dial-annual","government quarterly":"dial-quarterly","government monthly":"dial-monthly","government weekly":"dial-weekly","government daily":"dial-daily","government hourly":"dial-hourly",
+ "civic comms":"comms-now","cosmic comms":"comms-future","comms lab":"comms-now","inspect sheath":"comms-now","comms now":"comms-now","comms past":"comms-past","bletchley park":"comms-past","post quantum":"comms-now","post-quantum":"comms-now","comms future":"comms-future","inspector content":"comms-inspector-content","inspector metadata":"comms-inspector-metadata","legal content":"comms-legal-content","legal metadata":"comms-legal-metadata",
  "help":"help","commands":"help","latest":"latest","latest update":"latest","what's new":"latest","whats new":"latest","live desk":"latest",
  "read latest":"read","read update":"read","read the update":"read","read aloud":"read",
  "stop":"stop","stop speaking":"stop","home":"home","go home":"home",
@@ -20,6 +22,8 @@ export function route(raw){
  "refresh":"refresh","refresh update":"refresh","show all":"clear","clear search":"clear"
  };
  if(exact[normalized])return {action:exact[normalized]};
+ const ca=normalized.match(/^comms answer (one|two|three|1|2|3)$/);
+ if(ca)return {action:"comms-answer",index:({one:0,two:1,three:2,1:0,2:1,3:2})[ca[1]]};
  const a=normalized.match(/^answer (one|two|three|four|1|2|3|4|a|b|c|d)$/);
  if(a)return {action:"answer",index:({one:0,two:1,three:2,four:3,1:0,2:1,3:2,4:3,a:0,b:1,c:2,d:3})[a[1]]};
  const p=normalized.match(/^(?:ask (?:the )?machine(?: about)?|quad(?: hex64)?|ask hex64) (channels|receipt|math|voice)$/);

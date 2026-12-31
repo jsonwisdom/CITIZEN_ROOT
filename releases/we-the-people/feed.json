@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T13:25:59.232Z",
+  "updated_at": "2026-12-31T13:55:03.669Z",
   "topics": [
     {
       "id": "civic",
@@ -149,6 +149,28 @@
         {
           "label": "Supreme Seymour protocol",
           "url": "https://github.com/jsonwisdom/COMPUTERWISDOM/tree/master/SUPREME_SEYMOUR"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20261231T1355Z",
+      "published_at": "2026-12-31T13:55:03.669Z",
+      "topic": "congress",
+      "lane": "REPORT",
+      "title": "The constitutional clock: when does a new Congress begin?",
+      "summary": "The Twentieth Amendment sets a January 3 noon boundary for congressional terms. For the transition to the 120th Congress, that is January 3, 2027 at 12:00 p.m. Eastern (11:00 a.m. Central). The Senate's published schedule also calls for the new Congress to convene then.",
+      "evidence": "Section 1 of Amendment XX sets the congressional term boundary; Section 2 provides for the annual assembly of Congress, with a different date permitted by law. The Senate Daily Press schedule lists the upcoming noon convening of the 120th Congress.",
+      "counterpoint": "A term's constitutional start and the scheduled meeting or swearing-in are distinct events. A posted schedule is a plan, not evidence that the future meeting has taken place.",
+      "improvement": "Proposed: a source-linked civic calendar that labels constitutional deadlines separately from announced meeting schedules. Verify each entry against a primary source and mark future events as scheduled until completed.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "Congress.gov — U.S. Constitution, Amendment XX",
+          "url": "https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf#page=18"
+        },
+        {
+          "label": "U.S. Senate Daily Press — published schedule",
+          "url": "https://www.dailypress.senate.gov/?gsid=e1d6991a-d8f8-409f-a676-ce7b32089124"
         }
       ]
     }

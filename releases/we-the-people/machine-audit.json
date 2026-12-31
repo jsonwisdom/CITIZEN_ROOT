@@ -1,7 +1,7 @@
 {
   "schema": "WTP_MACHINE_WATCH_V1",
   "id": "MACHINE-WATCH-20261231-001",
-  "issued_at": "2026-12-31T14:02:31.032Z",
+  "issued_at": "2026-12-31T14:05:35.727Z",
   "mode": "LOCAL_SEYMOUR_ROLE_GATED_ORCHESTRATION",
   "policy": {
     "source": "https://github.com/jsonwisdom/seymour-swarm-orchestrator/blob/main/src/constitutional-rules.ts",

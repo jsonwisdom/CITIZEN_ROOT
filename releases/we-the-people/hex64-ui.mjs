@@ -2,21 +2,23 @@ import {route,checkReceipt,PRESETS} from "./hex64-core.mjs";
 const $=id=>document.getElementById(id);
 const status=$("hex-status"),result=$("hex-result"), receipt=$("hex-receipt"), input=$("hex-command"), talk=$("hex-talk"), read=$("hex-read"), stop=$("hex-stop");
 const synth=window.speechSynthesis, Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
-let recognition=null, listening=false, speakingUtterance=null, busy=false;
+const floating=$("hex-float");
+let recognition=null, listening=false, speakingUtterance=null, busy=false, lastSpeechPublic=true;
 function sayStatus(text){status.textContent=text}
-function speak(text){
+function speak(text,publicText=true){
  if(!synth||!window.SpeechSynthesisUtterance){sayStatus("Speech output unavailable; read the text below.");return;}
  synth.cancel();const u=new SpeechSynthesisUtterance(String(text).slice(0,1800));u.lang="en-US";u.rate=.93;
  const voices=synth.getVoices().filter(v=>v.localService&&v.lang?.startsWith("en"));
  const selected=voices.find(v=>/Samantha|Victoria|Karen|Zira|Jenny|Ava|Joanna|Moira|Tessa|Serena/i.test(v.name))||voices[0];if(selected)u.voice=selected;
- else {sayStatus("No local English speech voice is available; text remains available.");return;}
+ else if(!publicText){sayStatus("No local English voice; private commands stay as text.");return;}
+ else {sayStatus("Reading public text with the browser default voice.");}
  speakingUtterance=u;
  u.onend=()=>{if(speakingUtterance===u){speakingUtterance=null;sayStatus("Sister Syntax ready.")}};
  u.onerror=()=>{if(speakingUtterance===u){speakingUtterance=null;sayStatus("Audio unavailable. Read the response below.")}};
  synth.speak(u);
 }
 function go(id){$(id)?.scrollIntoView({block:"start",behavior:"smooth"});if(history.replaceState)history.replaceState(null,"","#"+id)}
-function respond(text,voice=false){result.textContent=text;if(voice)speak(text)}
+function respond(text,voice=false,publicText=true){result.textContent=text;lastSpeechPublic=publicText;if(voice)speak(text,publicText)}
 function latest(){const article=$("hero");return article?.innerText?.trim()||"The public ledger is loading."}
 async function askEngine(key,voice){
  if(busy){sayStatus("One machine request at a time.");return;}
@@ -49,7 +51,7 @@ async function run(raw,voice=false){
  case "next":{const b=$("quiz-next");if(b.disabled){respond("Answer the current clue first.",voice);break}b.click();respond($("quiz-question").textContent,voice);break;}
  case "restart":$("quiz-reset").click();go("missions");respond($("quiz-question").textContent,voice);break;
  case "answer":{const b=$("quiz-choices").querySelectorAll("button")[cmd.index];if(!b||b.disabled){respond("There is no available answer at that position.",voice);break}b.click();respond($("quiz-feedback").textContent||"Answer recorded.",voice);break}
- case "search":$("search").value=cmd.value;$("search").dispatchEvent(new Event("input",{bubbles:true}));go("subjects");respond("Searching the public editions for "+cmd.value+".",voice);break;
+ case "search":$("search").value=cmd.value;$("search").dispatchEvent(new Event("input",{bubbles:true}));go("subjects");respond("Searching the public editions for "+cmd.value+".",false,false);if(voice)speak("Search loaded.");break;
  case "draft":$("ask-input").value=cmd.value;$("make-case").click();go("ask");respond("Your private, on-page investigation checklist is ready. It was not submitted or published.",voice);break;
  case "engine":await askEngine(cmd.preset,voice);break;
  case "help":respond("Try: latest update, read latest, play, answer one, next clue, machine audit, search Congress, question Why do laws change, or ask machine channels.",voice);break;
@@ -59,8 +61,9 @@ async function run(raw,voice=false){
 $("hex-form").addEventListener("submit",e=>{e.preventDefault();if(input.value.trim())void run(input.value,false)});
 $("hex-presets").addEventListener("click",e=>{let b=e.target.closest("button[data-preset]");if(b)void run("ask machine "+b.dataset.preset,false)});
 read.disabled=!synth||!window.SpeechSynthesisUtterance;
-read.addEventListener("click",()=>speak(result.textContent||latest()));stop.addEventListener("click",()=>{void run("stop")});
-if(!Speech){talk.disabled=true;sayStatus("Microphone recognition is not available in this browser. Type a command below.");}
+read.addEventListener("click",()=>speak(result.textContent||latest(),lastSpeechPublic));stop.addEventListener("click",()=>{void run("stop")});
+floating.addEventListener("click",()=>{if(!Speech){go("hex64");input.focus();return}talk.click()});
+if(!Speech){talk.disabled=true;floating.textContent="HEX64 · Type";sayStatus("Microphone recognition is not available in this browser. Type a command below.");}
 else {
  sayStatus("Ready · tap to talk. Browser speech processing may use its provider.");
  talk.addEventListener("click",()=>{
@@ -68,10 +71,10 @@ else {
   synth?.cancel();
   try{
    recognition=new Speech();recognition.lang="en-US";recognition.interimResults=false;recognition.continuous=false;recognition.maxAlternatives=1;
-   recognition.onstart=()=>{listening=true;talk.setAttribute("aria-pressed","true");talk.textContent="Release / stop";sayStatus("Listening… say one command.")};
+   recognition.onstart=()=>{listening=true;talk.setAttribute("aria-pressed","true");talk.textContent="Release / stop";floating.textContent="HEX64 · Stop";floating.setAttribute("aria-pressed","true");sayStatus("Listening… say one command.")};
    recognition.onresult=e=>{const words=e.results?.[0]?.[0]?.transcript||"";input.value=words.slice(0,700);sayStatus("Transcript received.");void run(words,true)};
    recognition.onerror=e=>{sayStatus("Microphone unavailable ("+e.error+"). Type a command instead.")};
-   recognition.onend=()=>{listening=false;talk.setAttribute("aria-pressed","false");talk.textContent="Tap to talk"};
+   recognition.onend=()=>{listening=false;talk.setAttribute("aria-pressed","false");talk.textContent="Tap to talk";floating.textContent="HEX64 · Talk";floating.setAttribute("aria-pressed","false")};
    recognition.start();
   }catch{sayStatus("Microphone could not start. Type a command instead.")}
  })

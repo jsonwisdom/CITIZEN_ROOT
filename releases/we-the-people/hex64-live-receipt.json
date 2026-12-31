@@ -1,0 +1,58 @@
+{
+  "schema": "WTP_HEX64_LIVE_RECEIPT_V1",
+  "id": "HEX64-LIVE-20261231-001",
+  "observed_at": "2026-12-31T14:06:00.340Z",
+  "scope": "Existing public Quad Hex64 endpoint through live website; fixed preset questions only. SHA-256 recomputed in the browser for each returned receipt.",
+  "endpoint": "https://quad-hex64-engine-001.jaywisdom44.workers.dev/v1/ask",
+  "previous_site_commit": "c1aa1ba1bc9cc30c573fa48f463aac9c84719ac6",
+  "live_results": [
+    {
+      "preset": "channels",
+      "status": "ANSWERED",
+      "lane": "LIBRARIAN",
+      "slot": 48,
+      "receipt_sha256": "2de2e4e12499eed326bfe42d577a15b71249870451e6be10fde26f6ac5d868c8",
+      "replay": "PASS",
+      "result": "256 logical channels, 4 lanes of 64"
+    },
+    {
+      "preset": "math",
+      "status": "ANSWERED",
+      "lane": "SILICON",
+      "slot": 14,
+      "receipt_sha256": "402809b17b68e431b04bd3f8d5bd445ffee0a6da662e210950c9e7efbcf7732e",
+      "replay": "PASS",
+      "result": "8 * 8 = 64"
+    },
+    {
+      "preset": "receipt",
+      "status": "ANSWERED",
+      "lane": "LIBRARIAN",
+      "slot": 34,
+      "receipt_sha256": "31afe3a55e282f70a92e22a7cc34350478aa7e0facea2f8fde84584d7b51bec7",
+      "replay": "PASS"
+    },
+    {
+      "preset": "voice",
+      "status": "ANSWERED",
+      "lane": "LIBRARIAN",
+      "slot": 38,
+      "receipt_sha256": "606f78c0529d02cfad66bdbc4273ca960470f575d37ee4d9372e9722aa181121",
+      "replay": "PASS"
+    }
+  ],
+  "typed_command": {
+    "local_question": "PASS",
+    "navigation": "PASS",
+    "quiz_answer": "PASS after replay"
+  },
+  "microphone": {
+    "browser_controls_present": true,
+    "physical_audio_capture": "UNVERIFIED",
+    "speech_output": "UNVERIFIED; test browser reported no local English voice before output fallback update"
+  },
+  "scope_limit": "Receipt replay binds returned fields, not external truth, identity, or independent model execution. No raw voice sent to the application; browser recognition may use a speech provider. Preset questions only reach Quad. No new paid inference or credentials. No mid-flight private or public writes by voice.",
+  "verified_presets": 4,
+  "total_presets": 4,
+  "authority": false
+}

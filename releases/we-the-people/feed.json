@@ -1,0 +1,156 @@
+{
+  "schema": "we-the-people-hourly-v1",
+  "updated_at": "2026-12-31T13:25:59.232Z",
+  "topics": [
+    {
+      "id": "civic",
+      "name": "We the People",
+      "description": "Citizen questions and practical improvements"
+    },
+    {
+      "id": "congress",
+      "name": "Congress",
+      "description": "Legislation, representation and oversight"
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "description": "Due process, courts and documented decisions"
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "description": "Reproducibility, evidence and discovery"
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "description": "Computing, security and AI"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "description": "Transportation, networks and public works"
+    },
+    {
+      "id": "treasury",
+      "name": "Treasury",
+      "description": "Budgets, spending and accounting"
+    },
+    {
+      "id": "health",
+      "name": "Public health",
+      "description": "Public health systems and evidence"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Learning, schools and useful explanations"
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "description": "Power, resilience and costs"
+    },
+    {
+      "id": "economy",
+      "name": "Economy",
+      "description": "Jobs, businesses and consumer impact"
+    },
+    {
+      "id": "agency",
+      "name": "Government operations",
+      "description": "Services, accountability and measurable performance"
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "description": "Resources, resilience and stewardship"
+    },
+    {
+      "id": "local",
+      "name": "State and local",
+      "description": "Community-level public services"
+    },
+    {
+      "id": "black-bar",
+      "name": "Black Bar Press",
+      "description": "Documented journalism and critical analysis"
+    },
+    {
+      "id": "garbage",
+      "name": "Garbage Press",
+      "description": "Clearly labeled satire and civic humor"
+    }
+  ],
+  "characters": [
+    {
+      "name": "Supreme Seymour",
+      "purpose": "Question orchestration and evidence reconciliation",
+      "kind": "Recovered source roster"
+    },
+    {
+      "name": "Justice Merkle Root",
+      "purpose": "Provenance and tamper detection",
+      "kind": "Recovered game character"
+    },
+    {
+      "name": "Justice Quorum Quinn",
+      "purpose": "Test competing perspectives; consensus is not truth",
+      "kind": "Recovered game character"
+    },
+    {
+      "name": "Justice Entropy Eve",
+      "purpose": "Audit reproducible random selection",
+      "kind": "Recovered game character"
+    },
+    {
+      "name": "Librarian",
+      "purpose": "Recover and preserve supporting sources",
+      "kind": "Recovered historical role"
+    },
+    {
+      "name": "Gopher Math",
+      "purpose": "Compute, test assumptions and compare costs",
+      "kind": "Recovered service name"
+    },
+    {
+      "name": "Computer Wizard",
+      "purpose": "Track measured improvements and next work",
+      "kind": "Recovered operational role"
+    },
+    {
+      "name": "Penny Intelligence",
+      "purpose": "Package accountable, evidence-linked results",
+      "kind": "Recovered product"
+    }
+  ],
+  "updates": [
+    {
+      "id": "WTP-0001",
+      "published_at": "2026-12-31T13:25:59.232Z",
+      "topic": "civic",
+      "lane": "REPORT",
+      "title": "The first We the People update",
+      "summary": "Computer Wisdom is opening a civic intelligence front door organized around questions, evidence, contrasting interpretations and practical improvements. Existing public research and replay protocols will be reused rather than rebuilt.",
+      "evidence": "CITIZEN_ROOT describes a public federation of verifiable civic infrastructure. COMPUTERWISDOM documents an evidence-only operational charter and Supreme Seymour replay protocol.",
+      "counterpoint": "A published report or successful replay does not by itself establish substantive truth, government authority or a solved problem.",
+      "improvement": "Start one public hourly ledger, preserve source links, and compare each new update with the last. Keep the public stream separate from private work.",
+      "status": "FOUNDATION",
+      "sources": [
+        {
+          "label": "CITIZEN_ROOT",
+          "url": "https://github.com/jsonwisdom/CITIZEN_ROOT"
+        },
+        {
+          "label": "Computer Wisdom charter",
+          "url": "https://github.com/jsonwisdom/COMPUTERWISDOM/blob/master/CHARTER.md"
+        },
+        {
+          "label": "Supreme Seymour protocol",
+          "url": "https://github.com/jsonwisdom/COMPUTERWISDOM/tree/master/SUPREME_SEYMOUR"
+        }
+      ]
+    }
+  ]
+}

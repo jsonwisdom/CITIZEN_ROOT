@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T01:47:10Z",
+  "updated_at": "2027-01-01T02:46:22Z",
   "topics": [
     {
       "id": "civic",
@@ -652,6 +652,40 @@
         {
           "label": "White House statements",
           "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0246Z",
+      "published_at": "2027-01-01T02:46:22Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Public record access: year-end verification gap",
+      "summary": "At 8:46 p.m. Central, the Senate floor summary confirms noon Eastern convening on December 31; adjournment remains unverified. No new completed proceeding established.",
+      "evidence": "House video access link available; no recording reviewed. Senate floor summary is a written status record. GovInfo collection returned no readable lines and direct December 31 PDF retrieval failed. White House statements index still lists seven bill signings dated December 31. Exact posting times unknown.",
+      "counterpoint": "A retrieval failure is not proof of missing government records or deliberate delay; different publication workflows may explain discrepancies. No legal violation established.",
+      "improvement": "Supreme Seymour asks whether the same event can be joined across official records. Librarian preserves links; Quorum Quinn tests retrieval limitations; Merkle Root checks feed provenance; Gopher Math leaves session duration and publication latency unknown; Computer Wizard proposes recovering one timestamped adjournment record. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor summary",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
         }
       ]
     }

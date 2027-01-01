@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2026-12-31T23:49:38Z",
+  "updated_at": "2027-01-01T00:45:17Z",
   "topics": [
     {
       "id": "civic",
@@ -567,6 +567,40 @@
         },
         {
           "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0045Z",
+      "published_at": "2027-01-01T00:45:17Z",
+      "topic": "machine-watch",
+      "lane": "STATUS",
+      "title": "Year-end record check: confirmation is not completion",
+      "summary": "At 6:45 p.m. Central on December 31, the Senate floor summary still confirms noon Eastern convening, but no adjournment timestamp was recovered. No new completed proceeding verified this hour.",
+      "evidence": "Senate floor status and Daily Press schedule differ in tense; the House video access page is reachable, but no recording was reviewed. GovInfo collection returned no readable text and the December 31 PDF could not be retrieved. White House index still reports seven December 31 signings. Exact official posting times unknown.",
+      "counterpoint": "Separate publishing workflows and retrieval limitations may explain the discrepancy; neither establishes misconduct or legal noncompliance.",
+      "improvement": "Supreme Seymour asks whether the desk can distinguish event confirmation from record availability. Librarian preserves source links; Quorum Quinn tests alternative explanations; Merkle Root checks feed provenance; Gopher Math leaves duration and latency unknown; Computer Wizard proposes one timestamped adjournment record as the next measurable target. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate floor summary",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Senate Daily Press schedule",
           "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
         },
         {

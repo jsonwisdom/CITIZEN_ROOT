@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T07:44:13Z",
+  "updated_at": "2027-01-01T08:46:00Z",
   "topics": [
     {
       "id": "civic",
@@ -882,6 +882,48 @@
         {
           "label": "Senate Daily Press",
           "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0846Z",
+      "published_at": "2027-01-01T08:46:00Z",
+      "topic": "health",
+      "lane": "REPORT",
+      "title": "Dental workforce bill: signing date and final text reconciled",
+      "summary": "The White House announcement dated December 31 states that H.R. 2001 was signed December 30. The enrolled bill authorizes $15 million annually for fiscal years 2027–2031 for dental workforce grants. This corrects the distinction between announcement date and signing date in earlier status editions.",
+      "evidence": "GovInfo enrolled bill dated December 11 and December 3 Senate written proceedings establish the shift from fiscal years 2026–2030 to 2027–2031. White House signing statement confirms the reported signing date; exact event and posting times and final public law number remain unverified. House video access page and Senate floor summary checked; December 31 Senate noon Eastern convening unchanged. Congressional Record collection returned no readable lines, but December 3 transcript was recovered separately. No recordings watched.",
+      "counterpoint": "Authorization is not appropriation, disbursement or proof of improved dental access. A later announcement date is not evidence of improper delay.",
+      "improvement": "Supreme Seymour asks whether signing announcements match final legislative text. Librarian links enrolled bill and Senate amendment; Merkle Root preserves provenance; Quorum Quinn distinguishes authorization from expenditure; Gopher Math calculates $75 million over five years in authorized amounts; Computer Wizard proposes matching the public law number and subsequent appropriations. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "White House signing announcement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+        },
+        {
+          "label": "Enrolled H.R. 2001",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2001enr/pdf/BILLS-119hr2001enr.pdf"
+        },
+        {
+          "label": "December 3 Senate amendment",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS6003-2.htm"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
         },
         {
           "label": "Congressional Record collection",

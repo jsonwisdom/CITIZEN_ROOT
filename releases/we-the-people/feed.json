@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T04:23:04Z",
+  "updated_at": "2027-01-01T04:45:44Z",
   "topics": [
     {
       "id": "civic",
@@ -742,6 +742,44 @@
         {
           "label": "Public Machine Watch audit",
           "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/machine-audit.json"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0445Z",
+      "published_at": "2027-01-01T04:45:44Z",
+      "topic": "congress",
+      "lane": "REPORT",
+      "title": "What happened in the House on New Year's Eve?",
+      "summary": "The House Clerk records a December 31 session from 3:00 p.m. to 3:07:07 p.m. Eastern, with no recorded votes. A presidential veto message concerning H.R. 5682 was presented and referred to committee.",
+      "evidence": "Official written floor activity and FloorCast text reviewed; video access link checked, recording not reviewed. FloorCast activity last updated 3:30:36 p.m. Eastern; first publication time unknown. Senate official page confirms noon convening; adjournment time unknown. GovInfo collection was not readable, but December 28 Daily Digest scheduled both sessions. White House index lists seven December 31 signings; exact posting time unknown.",
+      "counterpoint": "A short pro forma session can still include procedural actions. No recorded votes does not mean no activity. Different record types and update workflows do not establish improper delay or legal violations.",
+      "improvement": "Supreme Seymour asks how citizens can distinguish a scheduled session from completed action. Librarian links the Clerk and prior digest; Quorum Quinn distinguishes procedural action from votes; Merkle Root preserves source provenance; Gopher Math computes 7 minutes 7 seconds of House session time, not publication latency; Computer Wizard proposes matching the veto referral to the final Congressional Record when accessible. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk floor actions",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+        },
+        {
+          "label": "House FloorCast",
+          "url": "https://live.house.gov/?date="
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "December 28 Congressional Record",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
         }
       ]
     }

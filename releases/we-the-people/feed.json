@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T06:47:59Z",
+  "updated_at": "2027-01-01T07:44:13Z",
   "topics": [
     {
       "id": "civic",
@@ -848,6 +848,40 @@
         {
           "label": "House video access",
           "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0744Z",
+      "published_at": "2027-01-01T07:44:13Z",
+      "topic": "agency",
+      "lane": "STATUS",
+      "title": "New Year public records: separating schedules from completed business",
+      "summary": "The December 31 Senate convening is confirmed by its floor summary, but the exact adjournment remains unknown. The White House index still lists seven December 31 bill signings. No new completed proceedings were verified in this check.",
+      "evidence": "House video access page and Senate floor summary reviewed; no recording watched. Senate Daily Press dated December 31 remains prospective. GovInfo collection returned no readable lines and direct December 31 PDF retrieval was inaccessible. White House statements index reviewed as dated announcements; exact event and publication times unknown except Senate convening at noon Eastern.",
+      "counterpoint": "Different publication workflows and retrieval limitations may explain the gap; this does not establish withholding or a legal violation.",
+      "improvement": "Supreme Seymour asks whether a dated announcement can be matched to a completed record. Librarian preserves links; Quorum Quinn distinguishes access from availability; Merkle Root preserves provenance; Gopher Math notes that duration cannot be calculated without adjournment; Computer Wizard proposes matching one announced bill to enacted text. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor summary",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
         },
         {
           "label": "Congressional Record collection",

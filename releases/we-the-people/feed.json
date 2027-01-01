@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T13:46:40Z",
+  "updated_at": "2027-01-01T14:44:34Z",
   "topics": [
     {
       "id": "civic",
@@ -1124,6 +1124,24 @@
         {
           "label": "House Clerk activity",
           "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1444Z",
+      "published_at": "2027-01-01T14:44:34Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "White House year-end signing notices: announcements versus enacted text",
+      "summary": "The official White House briefings index lists a notice of seven bills signed December 31 and two December 30 notices covering 65 and 103 bills respectively, with three vetoes in the latter notice. Exact signing times and publication times remain unknown.",
+      "evidence": "The White House written index was retrieved. It establishes the existence and dates of announcements, not independent verification of every enacted bill. No recording or transcript was reviewed.",
+      "counterpoint": "A signing announcement is useful for timely public communication; the enrolled text and public law record are needed to establish individual legal provisions.",
+      "improvement": "Supreme Seymour asks how readers can reconcile signing notices with public law records. Librarian links the official index; Merkle Root preserves dates; Quorum Quinn distinguishes announcements from statutory text; Gopher Math keeps counts separate pending deduplication; Computer Wizard proposes a bill-by-bill reconciliation. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "White House briefings and statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T17:47:19Z",
+  "updated_at": "2027-01-01T18:44:00Z",
   "topics": [
     {
       "id": "civic",
@@ -1204,6 +1204,28 @@
         {
           "label": "House FloorCast",
           "url": "https://live.house.gov/?date=2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1844Z",
+      "published_at": "2027-01-01T18:44:00Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Presidential veto reasons recovered; congressional document still unverified",
+      "summary": "The White House published a December 30 veto announcement and a written message on H.R. 5682. The President cited the tribal leadership's opposition to permitting legislation, border-wall litigation and objections to the land transaction.",
+      "evidence": "The dated presidential message establishes the administration's stated reasons, not independent proof of its assertions. House Document 119-218 could not be retrieved through the public web reader. Exact posting time unknown; no recording reviewed.",
+      "counterpoint": "The administration's objections are not a substitute for the enrolled bill, congressional rationale or independent evaluation of the proposed transaction.",
+      "improvement": "Link the recovered executive message to the previous handoff timeline; next reconcile the enrolled bill and congressional document. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "White House signing and veto announcement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+        },
+        {
+          "label": "Presidential veto message",
+          "url": "https://whitehouse.gov/wp-content/uploads/2026/12/2026HR5682Veto.pdf"
         }
       ]
     }

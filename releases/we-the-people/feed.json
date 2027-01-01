@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T22:48:36Z",
+  "updated_at": "2027-01-01T23:41:04Z",
   "topics": [
     {
       "id": "civic",
@@ -1330,6 +1330,32 @@
         {
           "label": "Senate Radio-TV Gallery",
           "url": "https://www.radiotv.senate.gov/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T2341Z",
+      "published_at": "2027-01-01T23:41:04Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "House floor record remains available through a fallback page",
+      "summary": "The House Clerk's fallback page displays December 31 floor activity while reporting technical difficulties. The last listed adjournment was at 3:07:07 p.m. Eastern (2:07:07 p.m. Central). The next meeting is scheduled for January 3 at 11 a.m. Eastern.",
+      "evidence": "The official Clerk fallback page and House homepage list the same adjournment time. The Republican Cloakroom lists no session January 1. These are textual activity and schedule records, not a reviewed video or transcript. Exact publication time and duration of technical difficulties are unknown.",
+      "counterpoint": "A fallback notice does not establish a loss of legislative records or a security incident. The House homepage provides corroborating activity information.",
+      "improvement": "Compare the Clerk fallback and House homepage for the next completed floor event; record event time, observed availability and publication time separately, marking unknowns.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "House Clerk fallback",
+          "url": "https://clerk.house.gov/static/"
+        },
+        {
+          "label": "House homepage",
+          "url": "https://www.house.gov/"
+        },
+        {
+          "label": "House Republican Cloakroom",
+          "url": "https://repcloakroom.house.gov/"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T08:46:00Z",
+  "updated_at": "2027-01-01T09:49:43Z",
   "topics": [
     {
       "id": "civic",
@@ -916,6 +916,48 @@
         {
           "label": "December 3 Senate amendment",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS6003-2.htm"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0949Z",
+      "published_at": "2027-01-01T09:49:43Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "From voice vote to law: tracing the dental workforce bill",
+      "summary": "The House Clerk records agreement to the Senate amendment to H.R. 2001 by voice vote on December 9, 2026 at 6:04:13 PM Eastern. The White House reports signing December 30 in its December 31 statement. A public law number was not independently recovered this hour.",
+      "evidence": "House Clerk written floor action log supplies the event timestamp; posting time unknown. GovInfo December 11 House calendar corroborates the December 9 agreement. House video access page readable; Senate floor summary confirms December 31 noon Eastern convening and schedules January 3 at 11:45 AM Eastern. Congressional Record collection returned no readable lines. White House statements checked; no newer signing announcement identified. No recording watched; exact signing and publication times unknown.",
+      "counterpoint": "A voice vote is a recognized legislative procedure and does not provide individual recorded votes. A missing law number in this search does not establish an unpublished law or improper delay.",
+      "improvement": "Supreme Seymour asks how a citizen can trace a bill from floor action to law. Librarian links the Clerk and White House records; Merkle Root retains source provenance; Quorum Quinn distinguishes voice votes from roll calls; Gopher Math notes 21 calendar days between House agreement and reported signing, not publication latency; Computer Wizard proposes recovering the numbered slip law. These are analytical roles.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk December 9 floor actions",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions?date=2026-12-09"
+        },
+        {
+          "label": "House calendar December 11",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-11/pdf/CCAL-119hcal-2026-12-11-pt9.pdf#page=26"
+        },
+        {
+          "label": "White House signing statement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
         },
         {
           "label": "House video access",

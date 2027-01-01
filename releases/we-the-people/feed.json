@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T09:49:43Z",
+  "updated_at": "2027-01-01T10:44:31Z",
   "topics": [
     {
       "id": "civic",
@@ -969,6 +969,44 @@
         },
         {
           "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1044Z",
+      "published_at": "2027-01-01T10:44:31Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "New Year public record watch: House and Senate transition schedules",
+      "summary": "The House Republican Cloakroom lists January 1 and 2 as days without House sessions. On January 3 the outgoing House is scheduled to meet at 11 AM Eastern and the new Congress at noon Eastern. Senate Daily Press lists the outgoing Senate session at 11:45 AM Eastern and the new Congress at noon. These are schedules, not completed proceedings.",
+      "evidence": "House video access page readable; Senate floor summary confirms December 31 noon Eastern convening. GovInfo Congressional Record collection returned no readable text. White House statements still list the December 31 seven-bill announcement as latest. House and Senate schedules are written public notices; exact posting times unknown. No recordings reviewed. December 31 Senate adjournment remains unverified.",
+      "counterpoint": "A scheduled recess or short procedural meeting does not establish neglect. A retrieval limitation does not prove a missing or improperly withheld record.",
+      "improvement": "Supreme Seymour asks how citizens can distinguish a scheduled transition from a completed one. Librarian links official schedules; Merkle Root preserves provenance; Quorum Quinn distinguishes plans from outcomes; Gopher Math calculates scheduled intervals of 60 minutes for the House and 15 for the Senate before noon, not session durations; Computer Wizard proposes comparing actual January 3 floor records against both schedules. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House schedule",
+          "url": "https://repcloakroom.house.gov/"
+        },
+        {
+          "label": "Senate Daily Press schedule",
+          "url": "https://www.dailypress.senate.gov/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record",
           "url": "https://www.govinfo.gov/app/collection/crec"
         },
         {

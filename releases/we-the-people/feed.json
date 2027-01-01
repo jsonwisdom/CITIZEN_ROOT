@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T00:45:17Z",
+  "updated_at": "2027-01-01T01:47:10Z",
   "topics": [
     {
       "id": "civic",
@@ -609,6 +609,44 @@
         },
         {
           "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0147Z",
+      "published_at": "2027-01-01T01:47:10Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "Congressional transition: calendar versus completed record",
+      "summary": "The official Senate floor summary confirms December 31 convening at noon Eastern. The December 31 Senate Calendar independently documents the scheduled start, not adjournment. January 3 transition remains scheduled.",
+      "evidence": "At 7:47 p.m. Central, House video access page, Senate floor summary, GovInfo collection and White House index checked. GovInfo collection yielded no readable text; the Senate Calendar cover was retrieved separately. White House index still reports seven December 31 signings. No recording reviewed; exact official posting times and Senate adjournment unknown.",
+      "counterpoint": "A calendar is a planning record, not proof of completion. Different publishing workflows can explain discrepancies without misconduct.",
+      "improvement": "Supreme Seymour asks how calendar and proceedings can be joined. Librarian identifies the calendar cover; Quorum Quinn separates schedule from completion; Merkle Root retains source links; Gopher Math calculates the scheduled January 3 transition interval of 15 minutes; Computer Wizard proposes matching one completed adjournment record. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate floor summary",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Senate Calendar December 31",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-12-31/pdf/CCAL-119scal-2026-12-31.pdf#page=1"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Congressional Record",
           "url": "https://www.govinfo.gov/app/collection/crec"
         },
         {

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T10:44:31Z",
+  "updated_at": "2027-01-01T10:54:35.890Z",
   "topics": [
     {
       "id": "civic",
@@ -1012,6 +1012,36 @@
         {
           "label": "White House statements",
           "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1054Z",
+      "published_at": "2027-01-01T10:54:35.890Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "New Year executive record watch: signing announcements remain latest",
+      "summary": "The White House statements index lists its December 31 seven-bill signing announcement as the latest entry. No newer statement was verified in this bounded check.",
+      "evidence": "The written White House index also lists two December 30 signing announcements. Exact signing and posting times are unknown. House video access page is readable; Senate written floor page lists December 31 convening and January 3 scheduled proceedings. GovInfo collection returned no readable lines. No recording or transcript reviewed.",
+      "counterpoint": "An unchanged index does not establish that no government activity occurred; a retrieval gap does not establish withholding.",
+      "improvement": "Supreme Seymour asks how to reconcile announcement dates with numbered public laws. Librarian preserves official links; Quorum Quinn distinguishes announcements from underlying law; Merkle Root retains provenance; Gopher Math leaves latency unknown; Computer Wizard proposes matching individual bill identifiers to published slip laws. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate floor",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Congressional Record",
+          "url": "https://www.govinfo.gov/app/collection/crec"
         }
       ]
     }

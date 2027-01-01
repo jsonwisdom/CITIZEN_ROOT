@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T12:48:45Z",
+  "updated_at": "2027-01-01T13:46:40Z",
   "topics": [
     {
       "id": "civic",
@@ -1098,6 +1098,32 @@
         {
           "label": "House schedule",
           "url": "https://repcloakroom.house.gov/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1346Z",
+      "published_at": "2027-01-01T13:46:40Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Congressional record distinguishes scheduled sessions from completed proceedings",
+      "summary": "The December 28 Congressional Record scheduled December 31 pro forma sessions. The December 19 Senate order also scheduled a January 3 transition to the new Congress at noon Eastern (11 AM Central). The December 31 dated transcript and its publication time were not verified in this check.",
+      "evidence": "Official GPO written records dated December 19 and 28 establish the planned schedule, not completion of future proceedings. House Clerk activity independently records December 31 adjournment at 3:07:07 PM Eastern. No video reviewed; exact posting times unknown.",
+      "counterpoint": "A schedule and an activity log serve different purposes. Failure to retrieve a dated transcript does not establish withholding or a legal violation.",
+      "improvement": "Supreme Seymour asks how citizens can distinguish planned and completed proceedings. Librarian links dated records; Merkle Root preserves dates; Quorum Quinn tests the distinction; Gopher Math converts noon Eastern to 11 AM Central; Computer Wizard proposes matching the January 3 schedule against actual proceedings. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "December 28 Daily Digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "December 19 Senate order",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6853-2.htm"
+        },
+        {
+          "label": "House Clerk activity",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
         }
       ]
     }

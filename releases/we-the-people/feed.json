@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T11:44:17Z",
+  "updated_at": "2027-01-01T12:48:45Z",
   "topics": [
     {
       "id": "civic",
@@ -1072,6 +1072,32 @@
         {
           "label": "White House statements",
           "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1248Z",
+      "published_at": "2027-01-01T12:48:45Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "House year-end adjournment timestamp recovered",
+      "summary": "The House Clerk records adjournment on December 31 at 3:07:07 PM Eastern (2:07:07 PM Central). The next meeting is scheduled for January 3 at 11 AM Eastern. The House schedule lists no session January 1 or 2.",
+      "evidence": "Official Clerk floor activity and House FloorCast agree on the adjournment timestamp. FloorCast lists 12 activities and zero votes for December 31. These are written activity records; no recording or verbatim transcript was reviewed. Exact publication time and publication delay remain unknown.",
+      "counterpoint": "A procedural meeting without votes is not evidence of neglect. A floor activity summary is not a complete transcript.",
+      "improvement": "Supreme Seymour asks whether the dated transcript corroborates the floor log. Librarian links the official records; Merkle Root preserves the event timestamp; Quorum Quinn distinguishes procedure from inactivity; Gopher Math converts Eastern to Central by subtracting one hour; Computer Wizard proposes matching the January 3 actual proceedings to the schedule. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk floor activity",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+        },
+        {
+          "label": "House FloorCast",
+          "url": "https://live.house.gov/?date="
+        },
+        {
+          "label": "House schedule",
+          "url": "https://repcloakroom.house.gov/"
         }
       ]
     }

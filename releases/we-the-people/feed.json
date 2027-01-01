@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T04:45:44Z",
+  "updated_at": "2027-01-01T05:47:29Z",
   "topics": [
     {
       "id": "civic",
@@ -776,6 +776,40 @@
         {
           "label": "December 28 Congressional Record",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0547Z",
+      "published_at": "2027-01-01T05:47:29Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Year-end Senate record: what is confirmed and what remains unknown",
+      "summary": "The Senate floor summary confirms December 31 convening at noon Eastern. The adjournment time remains unverified. The January 3 transition is scheduled, not completed.",
+      "evidence": "Senate floor summary and Daily Press schedule reviewed as written records; House video access page checked, no recording reviewed. GovInfo collection returned no readable lines and December 31 PDF retrieval failed. White House statements index still lists seven December 31 signings. Exact official publication times unknown.",
+      "counterpoint": "Different publication workflows or retrieval limitations may explain incomplete records; no evidence of unlawful delay. A schedule is not a transcript.",
+      "improvement": "Supreme Seymour asks whether the completed Senate record can be matched to the schedule. Librarian preserves official links; Quorum Quinn distinguishes access from availability; Merkle Root preserves provenance; Gopher Math notes the scheduled January 3 transition interval is 15 minutes, not actual duration; Computer Wizard proposes recovering the dated Senate transcript. These are analytical roles.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate floor summary",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "Senate Daily Press schedule",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
         },
         {
           "label": "White House statements",

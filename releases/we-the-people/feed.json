@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T21:43:29Z",
+  "updated_at": "2027-01-01T22:48:36Z",
   "topics": [
     {
       "id": "civic",
@@ -1304,6 +1304,32 @@
         {
           "label": "House legislative schedule",
           "url": "https://www.house.gov/legislative-activity"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T2248Z",
+      "published_at": "2027-01-01T22:48:36Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "Senate opening day: how to verify the oath and quorum",
+      "summary": "The Senate floor schedule confirms a December 31 pro forma meeting and schedules the final outgoing session for January 3 at 10:45 a.m. Central. The new Congress is scheduled to convene at 11 a.m. Central, with election certificates, oaths and a quorum expected.",
+      "evidence": "Official Senate floor proceedings report the December 31 meeting at 11 a.m. Central. The Senate Daily Press and Radio-TV galleries describe the January 3 agenda. These are official schedule and activity records; no video or transcript was reviewed. Exact source publication times are unknown.",
+      "counterpoint": "An agenda is not proof that an oath, quorum or resolution has occurred. A ceremonial reenactment is also distinct from the official floor oath.",
+      "improvement": "On January 3 compare three milestones (certificates, oaths, quorum) against actual floor activity and the Congressional Record; mark each separately and record publication delay only when timestamps exist.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/floor/"
+        },
+        {
+          "label": "Senate Daily Press Gallery",
+          "url": "https://www.dailypress.senate.gov/"
+        },
+        {
+          "label": "Senate Radio-TV Gallery",
+          "url": "https://www.radiotv.senate.gov/"
         }
       ]
     }

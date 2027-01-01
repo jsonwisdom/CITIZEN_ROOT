@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T05:47:29Z",
+  "updated_at": "2027-01-01T06:47:59Z",
   "topics": [
     {
       "id": "civic",
@@ -801,6 +801,48 @@
         },
         {
           "label": "Senate Daily Press schedule",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0647Z",
+      "published_at": "2027-01-01T06:47:59Z",
+      "topic": "congress",
+      "lane": "REPORT",
+      "title": "A 41-second Senate session: what the written record proves",
+      "summary": "The December 28 Congressional Record records Senate convening at 1:00:04 p.m. Eastern and adjournment at 1:00:45 p.m. Eastern, a 41-second session. This historical example provides a reproducible benchmark; December 31 adjournment remains unknown.",
+      "evidence": "December 28 official written proceedings, page S6863, reviewed; Daily Press separately confirms no business conducted. Exact posting time unknown. December 31 Senate floor summary confirms noon Eastern convening; Daily Press remains prospective. House video access page checked, no recordings reviewed. GovInfo collection returned no readable lines. White House index still lists seven December 31 signings.",
+      "counterpoint": "Brief pro forma sessions may serve procedural purposes; duration alone does not establish neglect or unlawful conduct. Retrieval limitations do not establish withholding.",
+      "improvement": "Supreme Seymour asks whether each session can be matched to a dated written record. Librarian identifies S6863; Quorum Quinn separates duration from performance; Merkle Root preserves source links; Gopher Math subtracts 4 from 45 seconds; Computer Wizard proposes applying the same calculation to December 31 once its transcript is available. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "December 28 Congressional Record S6863",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=5"
+        },
+        {
+          "label": "December 28 Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/monday-december-28-2026/"
+        },
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+        },
+        {
+          "label": "December 31 Senate Daily Press",
           "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
         },
         {

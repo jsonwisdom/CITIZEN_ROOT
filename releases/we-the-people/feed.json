@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T02:46:22Z",
+  "updated_at": "2027-01-01T03:42:26Z",
   "topics": [
     {
       "id": "civic",
@@ -686,6 +686,36 @@
         {
           "label": "Senate Daily Press",
           "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0342Z",
+      "published_at": "2027-01-01T03:42:26Z",
+      "topic": "agency",
+      "lane": "STATUS",
+      "title": "Year-end executive statements and record access",
+      "summary": "The White House statements index still lists seven bill signings dated December 31. No new completed congressional proceeding was verified in this check.",
+      "evidence": "House video access page readable; recording not reviewed. Senate floor page retrieval failed; Senate Daily Press still describes the December 31 noon Eastern session prospectively. GovInfo collection returned no readable lines and December 31 PDF retrieval failed. White House index is a written executive publication listing; signing event times and exact posting times unknown. Previous Senate convening confirmation was not independently reverified this hour.",
+      "counterpoint": "A retrieval failure or prospective schedule does not establish missing records, misconduct or a legal violation. Publication workflows may differ.",
+      "improvement": "Supreme Seymour asks whether executive signing announcements can be reconciled with enacted law records. Librarian retains readable source links; Quorum Quinn distinguishes access failure from absence; Merkle Root preserves prior editions; Gopher Math leaves latency unknown; Computer Wizard proposes matching one announced bill to its official enacted text. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/thursday-december-31-2026/"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
         }
       ]
     }

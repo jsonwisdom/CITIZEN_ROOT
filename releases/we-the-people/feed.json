@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T16:49:49Z",
+  "updated_at": "2027-01-01T17:47:19Z",
   "topics": [
     {
       "id": "civic",
@@ -1182,6 +1182,28 @@
         {
           "label": "White House December 31 signing announcement",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1747Z",
+      "published_at": "2027-01-01T17:47:19Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "House veto message: a documented 24-hour handoff",
+      "summary": "The House Clerk records receipt of the presidential veto message on H.R. 5682 at 3 PM Eastern December 30 and its presentation to the House at 3:03:28 PM Eastern December 31. The bill and message were referred to the Natural Resources Committee.",
+      "evidence": "Official House floor activity log and FloorCast written records. Receipt to presentation: 24 hours, 3 minutes, 28 seconds using reported timestamps; receipt time is only minute precision. Exact public posting time unknown. No recording reviewed.",
+      "counterpoint": "The interval spans separate legislative days and does not establish concealment or improper delay.",
+      "improvement": "Seymour asks for a veto handoff timeline; Librarian links official records; Merkle Root preserves timestamps; Quinn distinguishes procedural delay from wrongdoing; Gopher Math calculates approximately 24 hours and 3 minutes; Wizard proposes linking House Document 119-218 when available. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk floor actions",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+        },
+        {
+          "label": "House FloorCast",
+          "url": "https://live.house.gov/?date=2026-12-31"
         }
       ]
     }

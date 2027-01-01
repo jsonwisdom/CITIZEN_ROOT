@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T18:44:00Z",
+  "updated_at": "2027-01-01T19:42:30Z",
   "topics": [
     {
       "id": "civic",
@@ -1226,6 +1226,28 @@
         {
           "label": "Presidential veto message",
           "url": "https://whitehouse.gov/wp-content/uploads/2026/12/2026HR5682Veto.pdf"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1942Z",
+      "published_at": "2027-01-01T19:42:30Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "House floor log and official transcript serve different purposes",
+      "summary": "The Government Publishing Office describes overnight preparation of the daily Congressional Record. The House FloorCast separately records the December 31 adjournment at 3:07:07 PM Eastern and lists zero votes. The dated December 31 Congressional Record and its exact publication time remain unverified.",
+      "evidence": "GPO's daily edition description and the House FloorCast written activity log; no video reviewed. The general overnight production process is not a measured publication delay for this particular session.",
+      "counterpoint": "A floor activity log can be available before the edited official record; different publication schedules do not establish concealment.",
+      "improvement": "Seymour asks for paired event and publication timestamps; Librarian identifies the two official sources; Quinn distinguishes record types; Merkle Root preserves links; Gopher Math leaves elapsed time unknown; Wizard proposes a paired record index. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "GPO daily Congressional Record description",
+          "url": "https://bookstore.gpo.gov/catalog/congressional-record-daily"
+        },
+        {
+          "label": "House FloorCast",
+          "url": "https://live.house.gov/?date="
         }
       ]
     }

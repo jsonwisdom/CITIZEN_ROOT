@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T15:44:53Z",
+  "updated_at": "2027-01-01T16:49:49Z",
   "topics": [
     {
       "id": "civic",
@@ -1164,6 +1164,24 @@
         {
           "label": "White House December 12 signing notice",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1649Z",
+      "published_at": "2027-01-01T16:49:49Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Seven year-end bills: signing date and announcement date differ",
+      "summary": "The White House notice dated December 31 explicitly says seven bills were signed December 30, including H.R. 2001 on dental workforce grants and H.R. 7273 on NASA authorization. The announcement date is not the signing date.",
+      "evidence": "Official written executive statement retrieved; event date December 30, publication date December 31. Exact times, elapsed hours and individual public law numbers remain unverified. No recording reviewed.",
+      "counterpoint": "Separate signing and announcement dates are normal publication stages and do not establish withholding.",
+      "improvement": "Supreme Seymour asks for a dated bill-to-law crosswalk; Librarian identifies the official statement; Merkle Root preserves bill identifiers; Quorum Quinn separates event and posting dates; Gopher Math identifies a one-calendar-day difference, not a measured 24-hour delay; Computer Wizard proposes checking seven public law identifiers. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "White House December 31 signing announcement",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T20:49:05Z",
+  "updated_at": "2027-01-01T21:43:29Z",
   "topics": [
     {
       "id": "civic",
@@ -1278,6 +1278,32 @@
         {
           "label": "White House statements",
           "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T2143Z",
+      "published_at": "2027-01-01T21:43:29Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "House schedules transition to the 120th Congress",
+      "summary": "Official House schedules list January 3, 2027 as the transition day: the outgoing House meets at 10 a.m. Central and the new Congress convenes at 11 a.m. Central. The House is not in session January 1.",
+      "evidence": "The House Radio-Television Gallery lists the outgoing session and noon Eastern convening; the Republican Cloakroom independently lists the same schedule. These are scheduling records, not recordings of completed proceedings. Exact publication times are unknown.",
+      "counterpoint": "A schedule does not establish that proceedings occurred as planned; the actual floor record is needed.",
+      "improvement": "Compare both scheduled meeting times with the Clerk's actual floor activity and Congressional Record after January 3; record event and publication times separately.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "House Radio-Television Gallery",
+          "url": "https://radiotv.house.gov/"
+        },
+        {
+          "label": "House Republican Cloakroom",
+          "url": "https://repcloakroom.house.gov/"
+        },
+        {
+          "label": "House legislative schedule",
+          "url": "https://www.house.gov/legislative-activity"
         }
       ]
     }

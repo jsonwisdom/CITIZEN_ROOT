@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T10:54:35.890Z",
+  "updated_at": "2027-01-01T11:44:17Z",
   "topics": [
     {
       "id": "civic",
@@ -1042,6 +1042,36 @@
         {
           "label": "Congressional Record",
           "url": "https://www.govinfo.gov/app/collection/crec"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1144Z",
+      "published_at": "2027-01-01T11:44:17Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Senate year-end meeting confirmed; written record timing remains unknown",
+      "summary": "The official Senate floor page identifies December 31 at noon Eastern (11 AM Central) as the previous pro forma meeting and January 3 at 11:45 AM Eastern as the next scheduled meeting. The actual adjournment time and transcript publication time remain unverified.",
+      "evidence": "Senate floor proceedings: official written meeting summary, not a recording. House video access page is readable; no recording reviewed. GovInfo collection yielded no readable lines; attempted December 31 transcript URL was inaccessible. White House statements index still lists the December 31 seven-bill announcement first. Exact posting times unknown.",
+      "counterpoint": "A short procedural meeting may legitimately involve little business. A retrieval failure does not establish that a record is missing or withheld; no legal violation established.",
+      "improvement": "Supreme Seymour asks whether the meeting summary can be reconciled with the dated written record. Librarian links official sources; Merkle Root preserves provenance; Quorum Quinn distinguishes retrieval failure from withholding; Gopher Math leaves publication latency unknown; Computer Wizard proposes matching the adjournment timestamp to the daily digest. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/floor/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
         }
       ]
     }

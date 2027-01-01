@@ -1,0 +1,127 @@
+{
+  "schema": "wtp-research-batches-v1",
+  "authority": false,
+  "generated_central": "2026-12-31T22:58:31.478136-06:00",
+  "title": "Jason's Research — evidence, measurement and improvement",
+  "scope": "Public research summaries and new bounded teaching tools. Private Drive source files were read for provenance but are not mirrored or linked publicly.",
+  "batches": [
+    {
+      "id": "WTP-R001",
+      "title": "Recover and replay the evidence",
+      "status": "REPLAYED_HISTORICAL_MISMATCH",
+      "route": "/research/batch-001/",
+      "method": "Retrieve an exact Git commit's file bytes, hash them independently, and compare against a recorded SHA-256 claim.",
+      "source_replay": {
+        "claim_id": "MN_CIVIC_PACKET_V1",
+        "claim_repo": "jsonwisdom/JOY",
+        "claim_path": "alms/claims/MN_CIVIC_PACKET_V1.claim.v1.json",
+        "claim_git_blob_sha": "159af6dd0351f5cbf1439c45673674e0a15d7b54",
+        "source_commit": "be73b5cf0b6f51de93da83d4bcee84fe57947f56",
+        "source_path": "docs/mn_civic/packet_v1.md",
+        "source_git_blob_sha": "d4744d0ff4d272620aad0a6d16188d5c77386d9a",
+        "source_bytes": 851,
+        "expected_sha256": "aa85eeefb848f5e23db9c8797015c65d1f44c7a6b4a76afbb9c53712f36e595d",
+        "observed_sha256": "4c5b8d2ad2528fc64a0f3c9296077afe863dedc89f3f550a12c7c7ec3e5e862f",
+        "match": false,
+        "historical_record_status": "PASS as recorded; not supported by this replay",
+        "disposition": "HOLD_SOURCE_HASH_MISMATCH",
+        "raw_source_copy": "/research/mn-civic-packet-v1.md",
+        "limit": "A narrow byte-hash mismatch, not evidence of intentional wrongdoing or proof that every claim in the repository is invalid."
+      }
+    },
+    {
+      "id": "WTP-R002",
+      "title": "Q³W — maintain and upgrade",
+      "status": "NEW_PUBLIC_IMPLEMENTATION",
+      "route": "/q3w/",
+      "method": "Run a bounded read-only inspection of selected deployed assets and the news-feed schema; retain mismatches and never auto-promote a claim.",
+      "historical_role": "Maintenance and upgrades in the Naval Fleets design. A complete original Q³W executable was not located.",
+      "boundary": "No automated infrastructure changes, no external arbitrary targets, no uploads of user data, no new paid service."
+    },
+    {
+      "id": "WTP-R003",
+      "title": "JMATH — measure the wisdom dividend",
+      "status": "NEW_PUBLIC_IMPLEMENTATION",
+      "route": "/jmath/",
+      "method": "Compare paired binary performance on the same fixtures. ΔW = performance with reuse − performance without reuse.",
+      "historical_role": "Prior research defines the conceptual measurement layer; original dedicated executable not recovered.",
+      "reported_experiment": {
+        "date": "2026-12-10",
+        "fixtures": 64,
+        "positive": 32,
+        "negative": 32,
+        "with_reuse_correct": 54,
+        "baseline_correct": 54,
+        "with_reuse_false_acceptances": 10,
+        "with_reuse_false_rejections": 0,
+        "with_reuse_elapsed_seconds": 1.7468,
+        "baseline_elapsed_seconds": 0.002,
+        "accuracy_fraction": "54/64",
+        "accuracy_percent": 84.375,
+        "delta_accuracy_percentage_points": 0,
+        "false_acceptance_rate_among_negative_percent": 31.25,
+        "qualification": "REPORTED_NOT_INDEPENDENTLY_REPLAYED",
+        "limit": "The archived summary was retrieved; original fixture-level pairs and timing were not recovered for this release. Baseline false acceptance and paired transitions are not inferred."
+      },
+      "worked_example": {
+        "kind": "SYNTHETIC_TEACHING_EXAMPLE",
+        "with_reuse": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "without_reuse": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "n": 8,
+        "with_correct": 6,
+        "without_correct": 4,
+        "delta_fraction": "1/4",
+        "delta_percentage_points": 25,
+        "improved": 2,
+        "worsened": 0,
+        "unchanged": 6,
+        "local_python_fraction_crosscheck": "PASS"
+      }
+    }
+  ],
+  "wolfram": {
+    "context": "CONNECTOR_ERROR",
+    "language_evaluator": "CONNECTOR_ERROR",
+    "alpha": "CONNECTOR_ERROR",
+    "independent_wolfram_verification": false,
+    "local_crosscheck": "Python Fraction verified historical reported-count arithmetic and synthetic example. The Worker JavaScript algorithm is tested independently."
+  },
+  "public_provenance": {
+    "civic_root": {
+      "repository": "jsonwisdom/CITIZEN_ROOT",
+      "path": "CITIZEN_ROOT_INDEX.json",
+      "git_blob_sha": "c1d1de0ac600feb49f5438f200e59950f23c6b21"
+    },
+    "alms_validator": {
+      "repository": "jsonwisdom/JOY",
+      "path": "GOUJIAN/validators/validate_alms_receipt_v1.py",
+      "git_blob_sha": "ddf9bcfde99916148eabad6e1cbac4225bff3d7a",
+      "role": "Existing receipt validator observed; not replaced by this new calculator."
+    }
+  },
+  "principles": [
+    "Recover before replacing",
+    "Separate original source bytes, claims and verified replay",
+    "Preserve positive, negative and inconclusive outcomes",
+    "Use exact math; do not infer missing measurements",
+    "Human first, machine second, evidence always"
+  ]
+}

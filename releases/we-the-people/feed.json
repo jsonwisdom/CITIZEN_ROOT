@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T14:44:34Z",
+  "updated_at": "2027-01-01T15:44:53Z",
   "topics": [
     {
       "id": "civic",
@@ -1142,6 +1142,28 @@
         {
           "label": "White House briefings and statements",
           "url": "https://www.whitehouse.gov/briefings-statements/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T1544Z",
+      "published_at": "2027-01-01T15:44:53Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "From presidential signature to public law number: one verified example",
+      "summary": "The White House announced H.R. 1520 was signed December 12, 2026. The National Archives index identifies it as Public Law 119-163, approved the same date, at 140 Stat. 1352. The December 30 signing batch is not yet reconciled in this check.",
+      "evidence": "Two official written sources agree on bill number and approval date. The Archives explains that the Office of the Federal Register assigns public law numbers and prepares slip laws. Exact event and posting times unknown; no recording reviewed.",
+      "counterpoint": "Different publication stages can explain differences between signing notices and law indexes; an absent index entry alone does not establish withholding.",
+      "improvement": "Supreme Seymour asks for a bill-to-law crosswalk; Librarian links both sources; Merkle Root records identifiers; Quorum Quinn separates publication stages; Gopher Math counts one matched example; Computer Wizard proposes reconciling the December 30 batch. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "National Archives public law index",
+          "url": "https://www.archives.gov/federal-register/laws/current.html"
+        },
+        {
+          "label": "White House December 12 signing notice",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
         }
       ]
     }

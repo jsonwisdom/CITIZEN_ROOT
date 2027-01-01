@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T03:42:26Z",
+  "updated_at": "2027-01-01T04:23:04Z",
   "topics": [
     {
       "id": "civic",
@@ -716,6 +716,32 @@
         {
           "label": "Congressional Record collection",
           "url": "https://www.govinfo.gov/app/collection/crec"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T0423Z",
+      "published_at": "2027-01-01T04:23:04Z",
+      "topic": "civic",
+      "lane": "REPORT",
+      "title": "Year-end community report: put the people first",
+      "summary": "Today’s work puts public news, citizen questions and accessible learning ahead of the machinery behind them. A redesigned People’s Front Page was built and tested as a separate review edition; the established public homepage has not been replaced. The next step is human review on a real phone.",
+      "evidence": "The project’s December 31 recovery audit observed the separate Cloudflare preview rendering, a connected GitHub feed with 17 existing editions and 12 educational intelligence characters, a five-step local question checklist, and a HEX64 response of 8 × 8 = 64 with receipt replay PASS. Nine recorded asset hashes matched the preserved deployment package, and the embedded audit receipt matched byte for byte. The production deployment ID matched its recorded baseline. These are project verification observations, not a new government investigation. Wolfram's independent connector attempt returned an internal error.",
+      "counterpoint": "A browser test and a matching package do not establish complete live-asset byte equivalence, accurate reporting of every underlying news claim, accessibility on real iPhone/Safari, working microphone recognition, audible playback on the user's device or account-level billing. The separate preview is not password-protected; the redesigned homepage remains on HOLD pending human acceptance. No government affiliation or legal authority is claimed.",
+      "improvement": "Start with a question that matters to a citizen. Show the answer, public sources, uncertainty and a practical next step before the technical details. Ask the human to test the mobile reading experience, listening, navigation and question checklist; preserve the evidence and correct any defects before approving a production design release. Human first. Machine second. Evidence always.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Public release ledger and news archive",
+          "url": "https://github.com/jsonwisdom/CITIZEN_ROOT/tree/we-the-people-hourly-v1/releases/we-the-people"
+        },
+        {
+          "label": "Public HEX64 calculation receipt",
+          "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/hex64-live-receipt.json"
+        },
+        {
+          "label": "Public Machine Watch audit",
+          "url": "https://we-the-people-intelligence.jaywisdom44.workers.dev/machine-audit.json"
         }
       ]
     }

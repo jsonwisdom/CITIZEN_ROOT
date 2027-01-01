@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T19:42:30Z",
+  "updated_at": "2027-01-01T20:49:05Z",
   "topics": [
     {
       "id": "civic",
@@ -1248,6 +1248,36 @@
         {
           "label": "House FloorCast",
           "url": "https://live.house.gov/?date="
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270101T2049Z",
+      "published_at": "2027-01-01T20:49:05Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "Senate opening-day checklist: scheduled organization is not completed business",
+      "summary": "The Senate Periodical Press Gallery lists election certificates, swearing-in, a quorum and administrative resolutions for January 3. The Senate floor page confirms the December 31 noon Eastern pro forma meeting and the next scheduled January 3 meeting at 11:45 AM Eastern (10:45 AM Central).",
+      "evidence": "Official written schedule and floor summary retrieved January 1; exact posting times unknown. The December 31 Congressional Record PDF was inaccessible through the public reader; collection returned no readable text. House video access and White House statements index checked; no recording reviewed.",
+      "counterpoint": "Opening-day plans do not establish that any oath, quorum or resolution has occurred. A retrieval gap does not establish withholding.",
+      "improvement": "Seymour asks which opening-day milestones can be independently confirmed; Librarian links official schedules; Merkle Root preserves dates; Quinn separates plans from outcomes; Gopher Math converts Eastern to Central; Wizard proposes checking four milestones against actual records on January 3. Analytical roles only.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate Periodical Press Gallery",
+          "url": "https://www.periodicalpress.senate.gov/"
+        },
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/floor/"
+        },
+        {
+          "label": "House video access",
+          "url": "https://www.house.gov/watch-houselive"
+        },
+        {
+          "label": "White House statements",
+          "url": "https://www.whitehouse.gov/briefings-statements/"
         }
       ]
     }

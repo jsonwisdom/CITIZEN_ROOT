@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T03:47:33Z",
+  "updated_at": "2027-01-02T04:50:00Z",
   "topics": [
     {
       "id": "civic",
@@ -1404,6 +1404,24 @@
         {
           "label": "Senate Daily Press Gallery",
           "url": "https://www.dailypress.senate.gov/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0450Z",
+      "published_at": "2027-01-02T04:50:00Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "Senate opening-day order: the official page reference",
+      "summary": "The December 19 Congressional Record, volume 172 issue 195, pages S6853–S6854, records the Senate's agreed order for January 3: final pro forma session at 11:45 AM Eastern and new Congress at noon, with election certificates, oaths and a live quorum.",
+      "evidence": "The official written Senate order was recovered, adding a page-level reference to the earlier opening-day checklist. The December 31 daily issue remains unrecovered in this search. No recording reviewed; exact online posting time unknown.",
+      "counterpoint": "An agreed procedural order establishes the planned sequence, not completion of the January 3 proceedings.",
+      "improvement": "Compare the three opening-day milestones with the actual Senate record, using S6853–S6854 as the advance-order anchor. Preserve separate event and publication clocks.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "Congressional Record, December 19, Senate order",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6853-2.htm"
         }
       ]
     }

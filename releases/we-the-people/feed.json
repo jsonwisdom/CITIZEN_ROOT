@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T09:49:00Z",
+  "updated_at": "2027-01-02T10:44:00Z",
   "topics": [
     {
       "id": "civic",
@@ -1524,6 +1524,32 @@
         {
           "label": "House proposed rules explanation, page 9",
           "url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hres5-SxS.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T1044Z",
+      "published_at": "2027-01-02T10:44:00Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "Two congressional clocks: closing the 119th and opening the 120th",
+      "summary": "Official schedules place the outgoing House session at 11 a.m. Eastern and Senate pro forma at 11:45 a.m. Eastern on January 3, followed by the new Congress at noon Eastern (11 a.m. Central).",
+      "evidence": "House Clerk calendars CCAL-119hcal-2027-01-03 and CCAL-120hcal-2027-01-03, page 1, identify legislative days 168 and 1 respectively. Senate Daily Press lists the transition and expected opening business. These are schedules, not completed proceedings; exact source publication times are unknown.",
+      "counterpoint": "A calendar establishes planned business, not actual votes, adjournment or adoption of rules. No opening-day recording or transcript has been reviewed.",
+      "improvement": "Recovered both House calendar identifiers and the Senate transition schedule; use separate chamber and Congress identifiers when reconciling tomorrow's actual records.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "Outgoing House calendar",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2027-01-03/pdf/CCAL-119hcal-2027-01-03.pdf"
+        },
+        {
+          "label": "Incoming House calendar",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-120hcal-2027-01-03/pdf/CCAL-120hcal-2027-01-03.pdf"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/"
         }
       ]
     }

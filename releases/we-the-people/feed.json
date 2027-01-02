@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T06:45:14Z",
+  "updated_at": "2027-01-02T07:42:24Z",
   "topics": [
     {
       "id": "civic",
@@ -1466,6 +1466,28 @@
         {
           "label": "House Clerk floor actions",
           "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0742Z",
+      "published_at": "2027-01-02T07:42:24Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Congressional record watch: a document number is not the document",
+      "summary": "The House Clerk identifies House Document 119-218 as the intended printed veto message for H.R. 5682. The December 31 daily Congressional Record was not recovered in this check.",
+      "evidence": "The Clerk floor log records the December 31 notification at 3:03:27 PM and identifies the document number. The December 28 daily digest supplies the advance schedule. The 44 visible prior updates were recovered; earlier work already identified the veto handoff.",
+      "counterpoint": "A printing order is not proof of publication. Retrieval failure does not establish withholding, and the floor log is not the edited transcript.",
+      "improvement": "Use House Document 119-218 as the exact join key for the next document recovery; retain the existing event timestamps and leave publication time unknown. This check reconfirmed the identifier but did not recover the document.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk floor actions",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+        },
+        {
+          "label": "December 28 Congressional Record",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf"
         }
       ]
     }

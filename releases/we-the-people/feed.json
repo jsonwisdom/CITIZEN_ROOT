@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T08:48:16Z",
+  "updated_at": "2027-01-02T09:49:00Z",
   "topics": [
     {
       "id": "civic",
@@ -1505,6 +1505,24 @@
       "sources": [
         {
           "label": "House rules section-by-section explanation, page 9",
+          "url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hres5-SxS.pdf#page=9"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0949Z",
+      "published_at": "2027-01-02T09:49:00Z",
+      "topic": "congress",
+      "lane": "STATUS",
+      "title": "Proposed House rules distinguish rescissions procedure from spending authority",
+      "summary": "The proposed 120th Congress rules explanation says subsection (c) would turn off expedited rescissions procedures while retaining existing restrictions on unilateral executive rescissions. Adoption remains unverified.",
+      "evidence": "House section-by-section explanation, page 9, subsection (c), recovered alongside the previously indexed War Powers provision. This is a proposed rules explanation, not a completed proceeding. Exact publication time unknown; no recording reviewed. House Document 119-218 was not recovered in the current search.",
+      "counterpoint": "Changing expedited House procedures does not itself repeal statutory spending restrictions or establish executive compliance.",
+      "improvement": "Extend the opening-day comparison checklist from War Powers subsection (e) to rescissions subsection (c); compare both against the adopted text and recorded vote.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House proposed rules explanation, page 9",
           "url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hres5-SxS.pdf#page=9"
         }
       ]

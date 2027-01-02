@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T05:50:44Z",
+  "updated_at": "2027-01-02T06:45:14Z",
   "topics": [
     {
       "id": "civic",
@@ -1444,6 +1444,28 @@
         {
           "label": "December 28 Congressional Record digest",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0645Z",
+      "published_at": "2027-01-02T06:45:14Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "House FloorCast adds a timestamped caption record",
+      "summary": "The official House FloorCast for December 31 lists H.R. 5682's referral to Natural Resources, no votes, and a last-updated timestamp of 3:30:36 PM. It explicitly labels its caption text unreviewed.",
+      "evidence": "House FloorCast and Clerk floor actions independently describe the December 31 veto referral. The FloorCast timestamp is a page update marker, not a verified first-publication time. No video reviewed; dated Congressional Record remains unrecovered.",
+      "counterpoint": "Unreviewed captions can contain errors and are not the edited Congressional Record. A page update timestamp does not establish when a particular item first became public.",
+      "improvement": "Add caption provenance and page-update time to the existing floor-log versus transcript comparison; reconcile the captions against the dated official record when available. Keep publication latency unknown.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "House FloorCast",
+          "url": "https://live.house.gov/"
+        },
+        {
+          "label": "House Clerk floor actions",
+          "url": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
         }
       ]
     }

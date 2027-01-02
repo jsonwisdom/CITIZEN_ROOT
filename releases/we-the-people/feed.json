@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T01:52:39Z",
+  "updated_at": "2027-01-02T03:47:33Z",
   "topics": [
     {
       "id": "civic",
@@ -1382,6 +1382,28 @@
         {
           "label": "GovInfo — 2026 Congressional Record collection",
           "url": "https://www.govinfo.gov/app/collection/crec/2026"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0347Z",
+      "published_at": "2027-01-02T03:47:33Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "Senate year-end meeting confirmed; opening-day record still pending",
+      "summary": "The Senate floor page records its December 31 pro forma meeting at noon Eastern and schedules another for January 3 at 11:45 a.m. Eastern, ahead of the new Congress at noon. Opening-day outcomes are not yet established.",
+      "evidence": "Official Senate floor activity summary and Daily Press Gallery schedule checked January 1. The December 31 meeting time is documented; exact posting times and the dated transcript were not verified. No video reviewed. The recovered feed contains 40 prior editions, including the opening-day checklist and daily-versus-bound record distinction.",
+      "counterpoint": "A floor summary establishes a meeting occurred, not every action or communication during it. The upcoming schedule is not proof of completed business.",
+      "improvement": "Advance the opening-day checklist by independently confirming the last recorded meeting against the floor summary. Next match the January 3 actual proceedings to certificates, oaths and quorum, preserving chamber, date and document identifiers.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "Senate floor proceedings",
+          "url": "https://www.senate.gov/floor/"
+        },
+        {
+          "label": "Senate Daily Press Gallery",
+          "url": "https://www.dailypress.senate.gov/"
         }
       ]
     }

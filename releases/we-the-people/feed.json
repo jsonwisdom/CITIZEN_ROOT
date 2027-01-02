@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-01T23:41:04Z",
+  "updated_at": "2027-01-02T01:52:39Z",
   "topics": [
     {
       "id": "civic",
@@ -1356,6 +1356,32 @@
         {
           "label": "House Republican Cloakroom",
           "url": "https://repcloakroom.house.gov/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0152Z",
+      "published_at": "2027-01-02T01:52:39Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "From daily debates to the permanent Congressional Record",
+      "summary": "The Government Publishing Office distinguishes daily congressional proceedings from the permanent bound record, which is assembled, indexed and repaginated after each session. Readers should cite the edition and date, rather than assume daily and bound page numbers match. The December 31, 2026 daily issue was not independently recovered during this check.",
+      "evidence": "Government Dial: GovInfo's official daily and bound edition descriptions were reviewed. Record type: official publication guidance; event under review: the December 31 congressional proceedings; exact publication time of that day's daily issue and availability of its permanent bound counterpart are unverified. No floor recording or transcript was reviewed for this edition.",
+      "counterpoint": "The publication process does not establish that individual proceedings are missing, that a particular transcript has appeared, or that an edit changes the substance of a debate. A search result is not the dated record itself.",
+      "improvement": "For each proceeding, preserve the daily edition date, chamber, page or document identifier and source link; later reconcile against the bound edition and label any unresolved mapping. Measure publication delays only when both event and publication timestamps are documented.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "GovInfo — daily Congressional Record",
+          "url": "https://www.govinfo.gov/help/crec"
+        },
+        {
+          "label": "GovInfo — bound Congressional Record",
+          "url": "https://www.govinfo.gov/help/crecb"
+        },
+        {
+          "label": "GovInfo — 2026 Congressional Record collection",
+          "url": "https://www.govinfo.gov/app/collection/crec/2026"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T07:42:24Z",
+  "updated_at": "2027-01-02T08:48:16Z",
   "topics": [
     {
       "id": "civic",
@@ -1488,6 +1488,24 @@
         {
           "label": "December 28 Congressional Record",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0848Z",
+      "published_at": "2027-01-02T08:48:16Z",
+      "topic": "congress",
+      "lane": "REPORT",
+      "title": "Proposed House rules address War Powers discharge motions",
+      "summary": "A House-published section-by-section explanation of the proposed 120th Congress rules says motions to discharge measures under sections 6 or 7 of the War Powers Resolution would not be subject to a motion to table.",
+      "evidence": "The House rules explanation, page 9, describes subsection (e). This is a proposal, not evidence of adoption. The prior veto document search did not recover House Document 119-218.",
+      "counterpoint": "A procedural proposal does not establish a substantive decision on hostilities or executive compliance. The final adopted rules and opening-day proceedings must be checked.",
+      "improvement": "Add the proposed War Powers procedural provision to the opening-day checklist; compare subsection (e) with the adopted rules and recorded vote when available.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House rules section-by-section explanation, page 9",
+          "url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hres5-SxS.pdf#page=9"
         }
       ]
     }

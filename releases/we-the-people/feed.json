@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T10:44:00Z",
+  "updated_at": "2027-01-02T11:43:12Z",
   "topics": [
     {
       "id": "civic",
@@ -1550,6 +1550,32 @@
         {
           "label": "Senate Daily Press",
           "url": "https://www.dailypress.senate.gov/"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T1143Z",
+      "published_at": "2027-01-02T11:43:12Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "House adjournment record establishes the next meeting",
+      "summary": "The House Clerk's December 31 floor summary records adjournment at 3:07:07 p.m. Eastern and schedules the next meeting for January 3 at 11 a.m. Eastern. The House cloakroom independently lists January 2 as out of session.",
+      "evidence": "House Clerk floor activity, December 31, 2026, 15:07:07 Eastern (14:07:07 Central); electronic floor summary, publication time unknown, no recording reviewed. House cloakroom schedule corroborates the next meeting. Senate floor schedule separately records the December 31 noon pro forma and January 3 11:45 a.m. planned session.",
+      "counterpoint": "An adjournment announcement and calendar do not prove tomorrow's proceedings occurred or that proposed rules were adopted.",
+      "improvement": "Advance WTP-20270102T1044Z by linking the prior House adjournment event to the scheduled opening; next compare actual January 3 floor summaries and Congressional Record identifiers separately for each Congress.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "House Clerk floor activity",
+          "url": "https://clerk.house.gov/"
+        },
+        {
+          "label": "House cloakroom schedule",
+          "url": "https://repcloakroom.house.gov/"
+        },
+        {
+          "label": "Senate floor schedule",
+          "url": "https://www.senate.gov/legislative/schedule/floor_schedule.htm"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T04:50:00Z",
+  "updated_at": "2027-01-02T05:50:44Z",
   "topics": [
     {
       "id": "civic",
@@ -1422,6 +1422,28 @@
         {
           "label": "Congressional Record, December 19, Senate order",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6853-2.htm"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T0550Z",
+      "published_at": "2027-01-02T05:50:44Z",
+      "topic": "dc-records",
+      "lane": "STATUS",
+      "title": "House year-end activity: distinguish floor log from transcript",
+      "summary": "The House Clerk's December 31 activity summary lists convening at 3:00 PM and adjournment at 3:07:07 PM, with the next meeting scheduled for January 3 at 11 AM. The dated December 31 Congressional Record was not recovered in this search.",
+      "evidence": "Official House Clerk fallback and activity summary, plus December 28 Congressional Record daily digest D1206. The digest scheduled the December 31 meeting; the activity log confirms the event. Exact posting times unknown; no recording reviewed.",
+      "counterpoint": "A floor log is not a complete transcript. Missing search results do not establish missing records or wrongdoing.",
+      "improvement": "Pair the December 28 advance schedule with the December 31 actual floor log; preserve the seven-minute session interval separately from unknown publication latency. Next recover the dated daily issue.",
+      "status": "PARTIAL",
+      "sources": [
+        {
+          "label": "House Clerk fallback",
+          "url": "https://clerk.house.gov/Static/"
+        },
+        {
+          "label": "December 28 Congressional Record digest",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-28/pdf/CREC-2026-12-28.pdf#page=10"
         }
       ]
     }

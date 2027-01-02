@@ -1,6 +1,6 @@
 {
   "schema": "we-the-people-hourly-v1",
-  "updated_at": "2027-01-02T11:43:12Z",
+  "updated_at": "2027-01-02T12:43:21Z",
   "topics": [
     {
       "id": "civic",
@@ -1576,6 +1576,32 @@
         {
           "label": "Senate floor schedule",
           "url": "https://www.senate.gov/legislative/schedule/floor_schedule.htm"
+        }
+      ]
+    },
+    {
+      "id": "WTP-20270102T1243Z",
+      "published_at": "2027-01-02T12:43:21Z",
+      "topic": "dc-records",
+      "lane": "REPORT",
+      "title": "Senate opening calendar supplies a document-level checkpoint",
+      "summary": "The outgoing Senate's January 3 calendar identifies an 11:45 a.m. Eastern meeting. The incoming Senate is scheduled to convene at noon Eastern, with election certificates, oaths and a quorum expected.",
+      "evidence": "GovInfo document CCAL-119scal-2027-01-03, page 1, is a calendar for January 3, not a completed proceeding. Senate floor schedule confirms December 31 noon pro forma and the next meeting. Calendar publication time unknown; no video reviewed.",
+      "counterpoint": "A calendar and announced sequence do not establish that oaths, quorum or resolutions have occurred.",
+      "improvement": "Extend WTP-20270102T1143Z with the outgoing Senate calendar document identifier and a separate 15-minute scheduled transition interval. Next reconcile actual floor records for both Congresses.",
+      "status": "VERIFIED",
+      "sources": [
+        {
+          "label": "Senate calendar page 1",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2027-01-03/pdf/CCAL-119scal-2027-01-03.pdf"
+        },
+        {
+          "label": "Senate floor schedule",
+          "url": "https://www.senate.gov/legislative/schedule/floor_schedule.htm"
+        },
+        {
+          "label": "Senate Daily Press",
+          "url": "https://www.dailypress.senate.gov/"
         }
       ]
     }
